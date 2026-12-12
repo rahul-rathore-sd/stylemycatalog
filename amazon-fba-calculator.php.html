@@ -1,0 +1,1477 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#061b45">
+
+    <title>Amazon FBA Calculator | Calculate Fees & Profit</title>
+
+    <meta name="description"
+          content="Calculate Amazon FBA fees and profit per unit. Estimate referral fees, fulfillment fees, net profit and margin for Amazon India sellers.">
+
+    <meta name="robots"
+          content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+    <meta name="author" content="StyleMyCatalog">
+
+    <link rel="canonical" href="amazon-fba-calculator.php.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="StyleMyCatalog">
+    <meta property="og:title" content="Amazon FBA Calculator | StyleMyCatalog">
+    <meta property="og:description"
+          content="Estimate Amazon FBA fees, profit and margin per unit.">
+    <meta property="og:url" content="https://stylemycatalog.in/amazon-fba-calculator.php">
+    <meta property="og:image"
+          content="https://stylemycatalog.in/assets/images/og-home.svg">
+    <meta property="og:image:alt"
+          content="StyleMyCatalog Amazon FBA calculator">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Amazon FBA Calculator | StyleMyCatalog">
+    <meta name="twitter:description"
+          content="Estimate Amazon FBA fees, profit and margin per unit.">
+    <meta name="twitter:image"
+          content="https://stylemycatalog.in/assets/images/og-home.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <style>
+        :root {
+            --navy: #061b45;
+            --navy-2: #071f4c;
+            --blue: #1264e8;
+            --green: #15bd70;
+            --light-blue: #eef5ff;
+            --text: #15284b;
+            --muted: #6e7d92;
+            --border: #e5ebf3;
+            --white: #ffffff;
+            --danger: #e53935;
+            --warning: #f59e0b;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: #ffffff;
+            color: var(--text);
+        }
+
+        .fba-hero {
+            position: relative;
+            overflow: hidden;
+            padding: 110px 0 90px;
+            background:
+                radial-gradient(
+                    circle at 85% 20%,
+                    rgba(18, 100, 232, .34),
+                    transparent 31%
+                ),
+                radial-gradient(
+                    circle at 10% 90%,
+                    rgba(21, 189, 112, .16),
+                    transparent 28%
+                ),
+                linear-gradient(
+                    135deg,
+                    #041432 0%,
+                    #071f4c 52%,
+                    #0c4b9b 100%
+                );
+        }
+
+        .fba-hero::before,
+        .fba-hero::after {
+            content: "";
+            position: absolute;
+            border: 1px solid rgba(255, 255, 255, .1);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .fba-hero::before {
+            width: 520px;
+            height: 520px;
+            right: -220px;
+            top: -250px;
+        }
+
+        .fba-hero::after {
+            width: 360px;
+            height: 360px;
+            left: -220px;
+            bottom: -250px;
+        }
+
+        .fba-hero .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .fba-hero-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.1fr) minmax(340px, .9fr);
+            align-items: center;
+            gap: 65px;
+        }
+
+        .fba-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            margin-bottom: 22px;
+            color: #8de1b7;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: .09em;
+            text-transform: uppercase;
+        }
+
+        .fba-eyebrow::before {
+            content: "";
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background: var(--green);
+            box-shadow: 0 0 0 5px rgba(21, 189, 112, .15);
+        }
+
+        .fba-hero h1 {
+            max-width: 720px;
+            margin: 0;
+            color: var(--white);
+            font: 800 clamp(36px, 5vw, 64px)/1.08 "Plus Jakarta Sans", sans-serif;
+            letter-spacing: -.05em;
+        }
+
+        .fba-hero h1 span {
+            color: #40db8e;
+        }
+
+        .fba-hero-text {
+            max-width: 640px;
+            margin: 25px 0 0;
+            color: #c0d0e8;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .fba-hero-proof {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 28px;
+            margin-top: 38px;
+        }
+
+        .fba-hero-proof div {
+            display: grid;
+            gap: 4px;
+        }
+
+        .fba-hero-proof strong {
+            color: #ffffff;
+            font: 800 26px/1 "Plus Jakarta Sans", sans-serif;
+        }
+
+        .fba-hero-proof span {
+            color: #b6c7df;
+            font-size: 11px;
+        }
+
+        .fba-intro {
+            padding: 82px 0 35px;
+            text-align: center;
+        }
+
+        .fba-intro h2,
+        .fba-section-heading h2 {
+            margin: 0;
+            color: var(--navy);
+            font: 800 clamp(28px, 4vw, 46px)/1.12 "Plus Jakarta Sans", sans-serif;
+            letter-spacing: -.045em;
+        }
+
+        .fba-intro h2 span,
+        .fba-section-heading h2 span {
+            color: var(--blue);
+        }
+
+        .fba-intro p {
+            max-width: 690px;
+            margin: 18px auto 0;
+            color: var(--muted);
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .fba-section {
+            padding: 70px 0 90px;
+        }
+
+        .fba-section-heading {
+            max-width: 720px;
+            margin-bottom: 38px;
+        }
+
+        .fba-kicker {
+            margin-bottom: 14px;
+            color: var(--blue);
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: .13em;
+            text-transform: uppercase;
+        }
+
+        .fba-section-heading p {
+            margin: 17px 0 0;
+            color: var(--muted);
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .fba-calculator-wrapper {
+            display: grid;
+            grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+            gap: 35px;
+            align-items: start;
+        }
+
+        .fba-calculator-card {
+            padding: 28px;
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            background: #ffffff;
+            box-shadow: 0 18px 50px rgba(6, 27, 69, .08);
+        }
+
+        .fba-calculator-card h3 {
+            margin: 0 0 22px;
+            color: var(--navy);
+            font: 800 20px "Plus Jakarta Sans", sans-serif;
+        }
+
+        .fba-form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+
+        .fba-form-group {
+            display: grid;
+            gap: 7px;
+        }
+
+        .fba-form-group.full {
+            grid-column: 1 / -1;
+        }
+
+        .fba-form-group label {
+            color: #3b4c66;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .fba-form-group small {
+            color: var(--muted);
+            font-size: 10px;
+        }
+
+        .fba-form-group input,
+        .fba-form-group select {
+            width: 100%;
+            padding: 11px 12px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            font-size: 13px;
+            color: var(--text);
+            outline: none;
+            transition: .2s ease;
+        }
+
+        .fba-form-group input:focus,
+        .fba-form-group select:focus {
+            border-color: var(--blue);
+            box-shadow: 0 0 0 3px rgba(18, 100, 232, .08);
+        }
+
+        .fba-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            min-height: 46px;
+            padding: 0 20px;
+            border: 0;
+            border-radius: 10px;
+            background: var(--blue);
+            color: #ffffff;
+            font-size: 12px;
+            font-weight: 800;
+            cursor: pointer;
+            transition: .25s ease;
+        }
+
+        .fba-button:hover {
+            transform: translateY(-2px);
+            background: #0f56cf;
+        }
+
+        .fba-results-card {
+            padding: 28px;
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            background: #ffffff;
+            box-shadow: 0 18px 50px rgba(6, 27, 69, .08);
+        }
+
+        .fba-results-card h3 {
+            margin: 0 0 22px;
+            color: var(--navy);
+            font: 800 20px "Plus Jakarta Sans", sans-serif;
+        }
+
+        .fba-result-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+        }
+
+        .fba-result-item {
+            padding: 16px;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            background: #fbfcfe;
+        }
+
+        .fba-result-item strong {
+            display: block;
+            color: #3b4c66;
+            font-size: 11px;
+            font-weight: 800;
+            margin-bottom: 6px;
+        }
+
+        .fba-result-item .value {
+            display: block;
+            color: var(--navy);
+            font: 800 20px/1 "Plus Jakarta Sans", sans-serif;
+        }
+
+        .fba-result-item .value.profit {
+            color: var(--green);
+        }
+
+        .fba-result-item .value.loss {
+            color: var(--danger);
+        }
+
+        .fba-result-item .value.warning {
+            color: var(--warning);
+        }
+
+        .fba-result-note {
+            margin-top: 18px;
+            padding: 13px;
+            border-radius: 10px;
+            background: #f6f9fd;
+            color: var(--muted);
+            font-size: 11px;
+            line-height: 1.6;
+        }
+
+        .fba-features {
+            padding: 70px 0;
+            background: #f6f9fd;
+        }
+
+        .fba-features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .fba-feature-card {
+            padding: 24px;
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            background: #ffffff;
+        }
+
+        .fba-feature-icon {
+            display: grid;
+            width: 42px;
+            height: 42px;
+            margin-bottom: 16px;
+            place-items: center;
+            border-radius: 12px;
+            background: #eaf2ff;
+            color: var(--blue);
+            font-weight: 900;
+        }
+
+        .fba-feature-card:nth-child(2) .fba-feature-icon {
+            background: #e8fbf1;
+            color: #0bb967;
+        }
+
+        .fba-feature-card:nth-child(3) .fba-feature-icon {
+            background: #fff3e7;
+            color: #f08321;
+        }
+
+        .fba-feature-card h4 {
+            margin: 0 0 8px;
+            color: var(--navy);
+            font: 800 16px "Plus Jakarta Sans", sans-serif;
+        }
+
+        .fba-feature-card p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 12px;
+            line-height: 1.65;
+        }
+
+        .fba-cta {
+            padding: 78px 0;
+            text-align: center;
+            background:
+                radial-gradient(
+                    circle at 10% 20%,
+                    rgba(21, 189, 112, .18),
+                    transparent 27%
+                ),
+                linear-gradient(135deg, #041432, #0c4b9b);
+        }
+
+        .fba-cta h2 {
+            color: #ffffff;
+            font: 800 clamp(28px, 4vw, 46px)/1.12 "Plus Jakarta Sans", sans-serif;
+            letter-spacing: -.045em;
+            margin: 0;
+        }
+
+        .fba-cta h2 span {
+            color: #40db8e;
+        }
+
+        .fba-cta p {
+            max-width: 620px;
+            margin: 17px auto 27px;
+            color: #c1d0e6;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .fba-button-light {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 48px;
+            padding: 0 24px;
+            border-radius: 10px;
+            background: #ffcf3f;
+            color: #071b43;
+            font-size: 12px;
+            font-weight: 800;
+            text-decoration: none;
+            transition: .25s ease;
+        }
+
+        .fba-button-light:hover {
+            transform: translateY(-3px);
+            background: #ffe079;
+        }
+
+        @media (max-width: 980px) {
+            .fba-hero-grid,
+            .fba-calculator-wrapper,
+            .fba-features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .fba-hero-grid {
+                gap: 40px;
+            }
+
+            .fba-form-grid,
+            .fba-result-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 700px) {
+            .fba-hero {
+                padding: 95px 0 70px;
+            }
+
+            .fba-hero h1 {
+                font-size: 38px;
+            }
+
+            .fba-hero-text {
+                font-size: 14px;
+            }
+
+            .fba-intro,
+            .fba-section,
+            .fba-features,
+            .fba-cta {
+                padding: 60px 0;
+            }
+
+            .fba-calculator-card,
+            .fba-results-card {
+                padding: 22px;
+            }
+        }
+    </style>
+
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "BreadcrumbList",
+            "@id": "https://stylemycatalog.in/amazon-fba-calculator.php#breadcrumb",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://stylemycatalog.in/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Amazon FBA Calculator",
+                    "item": "https://stylemycatalog.in/amazon-fba-calculator.php"
+                }
+            ]
+        },
+        {
+            "@type": "SoftwareApplication",
+            "@id": "https://stylemycatalog.in/amazon-fba-calculator.php#software",
+            "name": "Amazon FBA Calculator",
+            "url": "https://stylemycatalog.in/amazon-fba-calculator.php",
+            "description": "Free online Amazon FBA calculator for Amazon India sellers. Estimate referral fees, fulfillment fees, net profit, profit margin and break-even price per unit.",
+            "applicationCategory": "BusinessApplication",
+            "applicationSubCategory": "E-commerce Calculator",
+            "operatingSystem": "Web",
+            "browserRequirements": "Requires JavaScript",
+            "softwareVersion": "1.0",
+            "offers": {
+                "@type": "Offer",
+                "url": "https://stylemycatalog.in/amazon-fba-calculator.php",
+                "price": "0",
+                "priceCurrency": "INR",
+                "availability": "https://schema.org/InStock"
+            },
+            "publisher": {
+                "@type": "Organization",
+                "name": "StyleMyCatalog",
+                "url": "https://stylemycatalog.in",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://stylemycatalog.in/assets/images/logo.png"
+                }
+            }
+        }
+    ]
+}
+</script>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S2TKY0PX2T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-S2TKY0PX2T');
+</script>
+</head>
+
+<body>
+
+<a class="skip-link" href="amazon-fba-calculator.php.html#main">Skip to main content</a>
+
+<header class="header" id="header">
+    <div class="container nav">
+
+        <a href="privacy-policy.html" class="logo" aria-label="StyleMyCatalog - Home">
+            <img
+                src="assets/images/logo.png"
+                alt="StyleMyCatalog - Your Complete eCommerce Growth Partner"
+                width="270"
+        height="60"
+            >
+        </a>
+
+        <button
+            class="menu-btn"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="nav-links"
+        >
+            <i></i>
+            <i></i>
+            <i></i>
+        </button>
+
+        <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+            <a href="privacy-policy.html">Home</a>
+            <a href="services.php.html">Services</a>
+            <a href="marketplaces.php.html">Marketplaces</a>
+            <a href="why-us.php.html">Why Us</a>
+            <a href="our-process.php.html">Our Process</a>
+            <!-- <a href="/business-calculator.php">Business Calculator</a>
+            <a href="/amazon-fba-calculator.php" class="active">Amazon FBA Calculator</a>
+             -->
+            <div class="nav-item-has-submenu">
+                <button
+                    type="button"
+                    class="nav-submenu-toggle"
+                    aria-expanded="false"
+                    aria-controls="calculator-submenu"
+                >
+                    Business Calculator
+                    <span class="submenu-arrow"></span>
+                </button>
+
+                <div class="nav-submenu" id="calculator-submenu">
+                    <a href="amazon-fba-calculator.php.html" class="active">Amazon FBA Calculator</a>
+                    <a href="pricing.php.html">Amazon Seller Calculator</a>
+                    <a href="faq.php.html">GST Calculator</a>
+                    <a href="pricing.php.html">Flipkart Seller Calculator</a>
+                    <a href="pricing.php.html">Meesho Seller Calculator</a>
+                    <a href="faq.php.html">Etsy Fees Calculator</a>
+                    <a href="pricing.php.html">eBay Fees Calculator</a>
+                    <a href="pricing.php.html">Profit Calculator</a>
+                </div>
+            </div>
+            <a href="pricing.php.html">Price</a>
+            <a href="faq.php.html">FAQ</a>
+            <a href="contact.php.html">Contact</a>
+            <a class="nav-button" href="contact.php.html">Get a Quote</a>
+        </nav>
+
+    </div>
+
+    <style>
+       
+        /* ========== NAV DROPDOWN BASE ========== */
+.nav-links {
+    position: relative;
+}
+
+/* Container for items that have submenus */
+.nav-item-has-submenu {
+    position: relative;
+    display: inline-block;
+}
+
+/* Toggle button (desktop + mobile) */
+.nav-submenu-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 8px 10px;
+    border-radius: 8px;
+    transition: background .2s ease, color .2s ease;
+}
+
+.nav-submenu-toggle:hover {
+    background: rgba(6, 27, 69, .06);
+}
+
+.submenu-arrow {
+    position: relative;
+    width: 10px;
+    height: 10px;
+    transition: transform .2s ease;
+}
+
+/* Simple down arrow using borders */
+.submenu-arrow::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 2px;
+    width: 6px;
+    height: 6px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg);
+}
+
+/* Rotate arrow when open */
+.nav-submenu-toggle[aria-expanded="true"] .submenu-arrow {
+    transform: rotate(180deg);
+}
+
+/* Submenu panel */
+.nav-submenu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 50;
+    min-width: 210px;
+    padding: 8px 0;
+    margin-top: 6px;
+    border: 1px solid #e5ebf3;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 15px 40px rgba(6, 27, 69, .12);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-6px);
+    transition: opacity .2s ease, transform .2s ease, visibility .2s ease;
+}
+
+/* Show submenu on hover (desktop) */
+@media (min-width: 992px) {
+    .nav-item-has-submenu:hover .nav-submenu {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+}
+
+/* Always hidden by default; shown via JS on mobile */
+.nav-submenu.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Submenu links */
+.nav-submenu a {
+    display: block;
+    padding: 9px 14px;
+    color: #15284b;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background .2s ease, color .2s ease;
+}
+
+.nav-submenu a:hover {
+    background: #f3f6fa;
+    color: #1264e8;
+}
+
+/* Active link styling (optional) */
+.nav-submenu a.active {
+    background: #eef5ff;
+    color: #1264e8;
+}
+
+/* ========== MOBILE MENU ADJUSTMENTS ========== */
+@media (max-width: 991px) {
+    .nav-links {
+        position: fixed;
+        top: 70px; /* adjust if your header height differs */
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: #ffffff;
+        padding: 20px 20px 40px;
+        overflow-y: auto;
+        transform: translateX(100%);
+        transition: transform .25s ease;
+    }
+
+    .nav-links.is-open {
+        transform: translateX(0);
+    }
+
+    .nav-links a,
+    .nav-submenu-toggle {
+        display: block;
+        width: 100%;
+        text-align: left;
+        padding: 12px 14px;
+        border-radius: 10px;
+    }
+
+    .nav-item-has-submenu {
+        display: block;
+        width: 100%;
+    }
+
+    .nav-submenu {
+        position: static;
+        box-shadow: none;
+        border: 1px solid #eef2f7;
+        margin-top: 8px;
+        display: none;
+    }
+
+    .nav-submenu.is-open {
+        display: block;
+    }
+}
+        </style>
+</header>
+
+<main id="main">
+
+    <!-- HERO -->
+    <section class="fba-hero">
+        <div class="container fba-hero-grid">
+
+            <div>
+                <div class="fba-eyebrow">
+                    Free Amazon seller tool
+                </div>
+
+                <h1>
+                    Calculate Amazon FBA fees
+                    and <span>profit per unit.</span>
+                </h1>
+
+                <p class="fba-hero-text">
+                    Estimate referral fees, fulfillment fees and your real net profit
+                    for Amazon India FBA listings. Use this calculator to plan pricing,
+                    margins and advertising budgets more confidently.
+                </p>
+
+                <div class="fba-hero-proof">
+                    <div>
+                        <strong>06</strong>
+                        <span>Key metrics</span>
+                    </div>
+
+                    <div>
+                        <strong>100%</strong>
+                        <span>Free to use</span>
+                    </div>
+
+                    <div>
+                        <strong>Real-time</strong>
+                        <span>Instant results</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fba-calculator-card">
+
+                <h3>Quick example</h3>
+
+                <div class="fba-result-grid">
+
+                    <div class="fba-result-item">
+                        <strong>Selling price</strong>
+                        <span class="value">₹999</span>
+                    </div>
+
+                    <div class="fba-result-item">
+                        <strong>Net profit</strong>
+                        <span class="value profit">₹182</span>
+                    </div>
+
+                    <div class="fba-result-item">
+                        <strong>Profit margin</strong>
+                        <span class="value">18.2%</span>
+                    </div>
+
+                    <div class="fba-result-item">
+                        <strong>ROI</strong>
+                        <span class="value">29.4%</span>
+                    </div>
+
+                </div>
+
+                <div class="fba-result-note">
+                    This is only an example. Enter your own numbers below to see
+                    personalized results for your Amazon FBA product.
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="fba-intro">
+        <div class="container">
+
+            <div class="fba-kicker">Amazon FBA calculator</div>
+
+            <h2>
+                Know your real profit after
+                <span>Amazon fees.</span>
+            </h2>
+
+            <p>
+                Amazon charges referral fees, FBA fulfillment fees and other costs.
+                This calculator helps you estimate net profit and margin per unit
+                before you list or scale a product.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- CALCULATOR -->
+    <section class="fba-section" id="calculator">
+        <div class="container">
+
+            <div class="fba-section-heading">
+                <div class="fba-kicker">Interactive calculator</div>
+
+                <h2>
+                    Enter your product details and see
+                    <span>instant results.</span>
+                </h2>
+
+                <p>
+                    All calculations are performed in your browser. No data is
+                    sent to any server.
+                </p>
+            </div>
+
+            <div class="fba-calculator-wrapper">
+
+                <!-- INPUTS -->
+                <div class="fba-calculator-card">
+
+                    <h3>Product details</h3>
+
+                    <form id="fbaCalc" class="fba-form-grid" autocomplete="off">
+
+                        <div class="fba-form-group full">
+                            <label for="price">
+                                Selling price per unit (₹)
+                            </label>
+                            <input
+                                type="number"
+                                id="price"
+                                name="price"
+                                min="1"
+                                step="1"
+                                placeholder="e.g. 999"
+                                required
+                            >
+                            <small>
+                                The price at which you sell each unit on Amazon.
+                            </small>
+                        </div>
+
+                        <div class="fba-form-group">
+                            <label for="cogs">
+                                Product cost per unit (₹)
+                            </label>
+                            <input
+                                type="number"
+                                id="cogs"
+                                name="cogs"
+                                min="0"
+                                step="1"
+                                placeholder="e.g. 350"
+                                required
+                            >
+                            <small>
+                                Manufacturing or purchase cost per unit.
+                            </small>
+                        </div>
+
+                        <div class="fba-form-group">
+                            <label for="shipping">
+                                Inbound shipping per unit (₹)
+                            </label>
+                            <input
+                                type="number"
+                                id="shipping"
+                                name="shipping"
+                                min="0"
+                                step="1"
+                                placeholder="e.g. 25"
+                                required
+                            >
+                            <small>
+                                Freight to Amazon warehouse, per unit.
+                            </small>
+                        </div>
+
+                        <div class="fba-form-group">
+                            <label for="referralPercent">
+                                Referral fee (%)
+                            </label>
+                            <input
+                                type="number"
+                                id="referralPercent"
+                                name="referralPercent"
+                                min="0"
+                                max="45"
+                                step="0.1"
+                                placeholder="e.g. 12"
+                                value="12"
+                                required
+                            >
+                            <small>
+                                Category referral fee. Common range 8–18%.
+                            </small>
+                        </div>
+
+                        <div class="fba-form-group">
+                            <label for="fbaFee">
+                                FBA fulfillment fee per unit (₹)
+                            </label>
+                            <input
+                                type="number"
+                                id="fbaFee"
+                                name="fbaFee"
+                                min="0"
+                                step="1"
+                                placeholder="e.g. 70"
+                                required
+                            >
+                            <small>
+                                Amazon pick & pack fee based on size/weight.
+                            </small>
+                        </div>
+
+                        <div class="fba-form-group">
+                            <label for="ads">
+                                Advertising per unit (₹)
+                            </label>
+                            <input
+                                type="number"
+                                id="ads"
+                                name="ads"
+                                min="0"
+                                step="1"
+                                placeholder="e.g. 60"
+                                required
+                            >
+                            <small>
+                                Average ad spend allocated per order.
+                            </small>
+                        </div>
+
+                        <div class="fba-form-group">
+                            <label for="other">
+                                Other costs per unit (₹)
+                            </label>
+                            <input
+                                type="number"
+                                id="other"
+                                name="other"
+                                min="0"
+                                step="1"
+                                placeholder="e.g. 15"
+                                required
+                            >
+                            <small>
+                                Packaging, prep, returns reserve, etc.
+                            </small>
+                        </div>
+
+                        <button type="submit" class="fba-button full">
+                            Calculate Amazon FBA Profit →
+                        </button>
+
+                    </form>
+
+                </div>
+
+                <!-- RESULTS -->
+                <div class="fba-results-card">
+
+                    <h3>Your results (per unit)</h3>
+
+                    <div class="fba-result-grid" id="resultGrid">
+
+                        <div class="fba-result-item">
+                            <strong>Referral fee</strong>
+                            <span class="value" id="referralFee">₹0</span>
+                        </div>
+
+                        <div class="fba-result-item">
+                            <strong>FBA fulfillment fee</strong>
+                            <span class="value" id="fbaFeeResult">₹0</span>
+                        </div>
+
+                        <div class="fba-result-item">
+                            <strong>Total Amazon fees</strong>
+                            <span class="value" id="totalAmazonFees">₹0</span>
+                        </div>
+
+                        <div class="fba-result-item">
+                            <strong>Net profit</strong>
+                            <span class="value" id="netProfit">₹0</span>
+                        </div>
+
+                        <div class="fba-result-item">
+                            <strong>Profit margin</strong>
+                            <span class="value" id="profitMargin">0%</span>
+                        </div>
+
+                        <div class="fba-result-item">
+                            <strong>ROI</strong>
+                            <span class="value" id="roi">0%</span>
+                        </div>
+
+                        <div class="fba-result-item full" style="grid-column: 1 / -1;">
+                            <strong>Break-even price (approx.)</strong>
+                            <span class="value" id="breakEvenPrice">₹0</span>
+                        </div>
+
+                    </div>
+
+                    <div class="fba-result-note">
+                        These values are estimates based on the inputs you provide.
+                        Actual Amazon fees may vary by category, size tier, weight,
+                        storage, promotions and policy changes.
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="fba-features">
+        <div class="container">
+
+            <div class="fba-section-heading">
+                <div class="fba-kicker">Why this matters</div>
+
+                <h2>
+                    Price with confidence using
+                    <span>better data.</span>
+                </h2>
+
+                <p>
+                    Understanding your fees and profit per unit helps you set safer
+                    prices, plan advertising and avoid selling at a loss.
+                </p>
+            </div>
+
+            <div class="fba-features-grid">
+
+                <div class="fba-feature-card">
+                    <div class="fba-feature-icon">01</div>
+
+                    <h4>Clear fee view</h4>
+
+                    <p>
+                        See how much Amazon takes as referral and fulfillment fees
+                        before you decide your selling price.
+                    </p>
+                </div>
+
+                <div class="fba-feature-card">
+                    <div class="fba-feature-icon">✓</div>
+
+                    <h4>Profit awareness</h4>
+
+                    <p>
+                        Understand your net profit and margin per unit so you can
+                        price products and campaigns more confidently.
+                    </p>
+                </div>
+
+                <div class="fba-feature-card">
+                    <div class="fba-feature-icon">↗</div>
+
+                    <h4>Smarter scaling</h4>
+
+                    <p>
+                        Use margin and ROI to decide which products are worth
+                        advertising and scaling on Amazon FBA.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="fba-cta">
+        <div class="container">
+
+            <div class="fba-kicker" style="color:#8de1b7;">
+                Need help with your Amazon catalog?
+            </div>
+
+            <h2>
+                Turn better data into
+                <span>better listings.</span>
+            </h2>
+
+            <p>
+                StyleMyCatalog helps you create marketplace‑ready product catalogs,
+                listings and creatives that support higher conversion and clearer
+                product information on Amazon, Flipkart and Meesho.
+            </p>
+
+            <a class="fba-button-light" href="contact.php.html">
+                Talk to Our Team →
+            </a>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-grid">
+
+        <div>
+            <a href="privacy-policy.html" class="logo" aria-label="StyleMyCatalog - Home">
+                <img
+                    src="assets/images/logo-footer.png"
+                    alt="StyleMyCatalog - Your Complete eCommerce Growth Partner"
+                    width="270"
+        height="60"
+                >
+            </a>
+
+            <p>
+                Cataloguing, listing, creative and marketplace support for
+                brands, sellers and manufacturers.
+            </p>
+        </div>
+
+        <div>
+            <h3>Cataloguing</h3>
+            <a href="services.php.html">Amazon Cataloguing</a>
+            <a href="services.php.html">Flipkart Cataloguing</a>
+            <a href="services.php.html">Meesho Cataloguing</a>
+            <a href="services.php.html">Bulk Cataloguing</a>
+        </div>
+
+        <div>
+            <h3>Services</h3>
+            <a href="services.php.html">Product Listing</a>
+            <a href="services.php.html">Product Design</a>
+            <a href="services.php.html">Account Management</a>
+            <a href="services.php.html">Advertising</a>
+        </div>
+
+        <div>
+            <h3>Contact</h3>
+            <a href="tel:+917838333174">+91 7838 333 174</a>
+            <a href="mailto:info@stylemycatalog.in">info@stylemycatalog.in</a>
+            <a href="contact.php.html">Get a Quote</a>
+            <a href="sitemap.xml">Sitemap</a>
+        </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+        <span>
+            © 2026 StyleMyCatalog. All rights reserved.
+        </span>
+
+        <span>
+            Cataloguing • Listing • Marketplace Growth
+        </span>
+    </div>
+</footer>
+
+<a
+    class="whatsapp-float"
+    href="https://wa.me/917838333174?text=Hello%20StyleMyCatalog%2C%20I%20need%20cataloguing%20services."
+    target="_blank"
+    rel="noopener"
+    aria-label="Chat with StyleMyCatalog on WhatsApp"
+>
+    WA
+</a>
+
+<script src="assets/js/main.js" defer></script>
+
+<script>
+(function () {
+    const form = document.getElementById('fbaCalc');
+    if (!form) return;
+
+    const priceEl = document.getElementById('price');
+    const cogsEl = document.getElementById('cogs');
+    const shippingEl = document.getElementById('shipping');
+    const referralPercentEl = document.getElementById('referralPercent');
+    const fbaFeeEl = document.getElementById('fbaFee');
+    const adsEl = document.getElementById('ads');
+    const otherEl = document.getElementById('other');
+
+    const referralFeeEl = document.getElementById('referralFee');
+    const fbaFeeResultEl = document.getElementById('fbaFeeResult');
+    const totalAmazonFeesEl = document.getElementById('totalAmazonFees');
+    const netProfitEl = document.getElementById('netProfit');
+    const profitMarginEl = document.getElementById('profitMargin');
+    const roiEl = document.getElementById('roi');
+    const breakEvenPriceEl = document.getElementById('breakEvenPrice');
+
+    function formatCurrency(num) {
+        if (!isFinite(num)) return '₹0';
+        return '₹' + Math.round(num).toLocaleString('en-IN');
+    }
+
+    function formatPercent(num) {
+        if (!isFinite(num)) return '0%';
+        return num.toFixed(1) + '%';
+    }
+
+    function calculate() {
+        const price = parseFloat(priceEl.value) || 0;
+        const cogs = parseFloat(cogsEl.value) || 0;
+        const shipping = parseFloat(shippingEl.value) || 0;
+        const referralPercent = parseFloat(referralPercentEl.value) || 0;
+        const fbaFee = parseFloat(fbaFeeEl.value) || 0;
+        const ads = parseFloat(adsEl.value) || 0;
+        const other = parseFloat(otherEl.value) || 0;
+
+        // Referral fee = selling price * (referral% / 100)
+        const referralFee = price * (referralPercent / 100);
+
+        // Total Amazon fees = referral fee + FBA fulfillment fee
+        const totalAmazonFees = referralFee + fbaFee;
+
+        // Total cost per unit = COGS + shipping + ads + other + totalAmazonFees
+        const totalCost = cogs + shipping + ads + other + totalAmazonFees;
+
+        // Net profit = selling price - total cost
+        const netProfit = price - totalCost;
+
+        // Profit margin % = (net profit / selling price) * 100
+        const profitMargin = price > 0 ? (netProfit / price) * 100 : 0;
+
+        // ROI % = (net profit / total cost) * 100
+        const roi = totalCost > 0 ? (netProfit / totalCost) * 100 : 0;
+
+        // Break-even price: price where netProfit = 0
+        // price = (cogs + shipping + ads + other + fbaFee) / (1 - referral%)
+        const r = referralPercent / 100;
+        const breakEvenPrice = (1 - r) > 0
+            ? (cogs + shipping + ads + other + fbaFee) / (1 - r)
+            : 0;
+
+        referralFeeEl.textContent = formatCurrency(referralFee);
+        fbaFeeResultEl.textContent = formatCurrency(fbaFee);
+        totalAmazonFeesEl.textContent = formatCurrency(totalAmazonFees);
+        netProfitEl.textContent = formatCurrency(netProfit);
+        profitMarginEl.textContent = formatPercent(profitMargin);
+        roiEl.textContent = formatPercent(roi);
+        breakEvenPriceEl.textContent = formatCurrency(breakEvenPrice);
+
+        // Color coding for profit/loss
+        netProfitEl.classList.remove('profit', 'loss', 'warning');
+        if (netProfit > 0) {
+            netProfitEl.classList.add('profit');
+        } else if (netProfit < 0) {
+            netProfitEl.classList.add('loss');
+        } else {
+            netProfitEl.classList.add('warning');
+        }
+    }
+
+    form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        calculate();
+    });
+
+    // Real-time recalculation on input change
+    [priceEl, cogsEl, shippingEl, referralPercentEl, fbaFeeEl, adsEl, otherEl].forEach(function (el) {
+        if (!el) return;
+        el.addEventListener('input', calculate);
+        el.addEventListener('change', calculate);
+    });
+
+    // Optional: pre-fill example values (uncomment if desired)
+    /*
+    priceEl.value = 999;
+    cogsEl.value = 350;
+    shippingEl.value = 25;
+    referralPercentEl.value = 12;
+    fbaFeeEl.value = 70;
+    adsEl.value = 60;
+    otherEl.value = 15;
+    calculate();
+    */
+})();
+</script>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+    const menuBtn = document.querySelector(".menu-btn");
+    const navLinks = document.getElementById("nav-links");
+    const submenuToggles = document.querySelectorAll(".nav-submenu-toggle");
+
+    // Existing mobile menu toggle (adapt if you already have this)
+    if (menuBtn && navLinks) {
+        menuBtn.addEventListener("click", function () {
+            const isOpen = navLinks.classList.contains("is-open");
+            navLinks.classList.toggle("is-open");
+            menuBtn.setAttribute("aria-expanded", String(!isOpen));
+        });
+    }
+
+    // Submenu toggle for mobile (and optional desktop click)
+    submenuToggles.forEach(function (toggle) {
+        toggle.addEventListener("click", function () {
+            const expanded = toggle.getAttribute("aria-expanded") === "true";
+            const submenuId = toggle.getAttribute("aria-controls");
+            const submenu = document.getElementById(submenuId);
+            if (!submenu) return;
+
+            // Close other submenus (optional)
+            document.querySelectorAll(".nav-submenu.is-open").forEach(function (other) {
+                if (other.id !== submenuId) {
+                    other.classList.remove("is-open");
+                    const otherToggle = document.querySelector(
+                        `.nav-submenu-toggle[aria-controls="${other.id}"]`
+                    );
+                    if (otherToggle) {
+                        otherToggle.setAttribute("aria-expanded", "false");
+                    }
+                }
+            });
+
+            // Toggle current
+            submenu.classList.toggle("is-open");
+            toggle.setAttribute("aria-expanded", String(!expanded));
+        });
+    });
+
+    // Close mobile menu when clicking a normal link
+    if (navLinks) {
+        navLinks.addEventListener("click", function (e) {
+            const target = e.target;
+            if (target.tagName === "A" && !target.closest(".nav-item-has-submenu")) {
+                navLinks.classList.remove("is-open");
+                if (menuBtn) {
+                    menuBtn.setAttribute("aria-expanded", "false");
+                }
+            }
+        });
+    }
+});
+    </script>
+</body>
+</html>

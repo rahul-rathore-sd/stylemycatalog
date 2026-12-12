@@ -1,0 +1,1290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Documents Center Services | Business Document Support | StyleMyCatalog</title>
+    <meta name="description" content="Professional Documents Center support for organizing, preparing and managing business documents for registrations, marketplace onboarding and online business needs.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="documents-center.php.html">
+
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Documents Center Services | Business Document Support | StyleMyCatalog">
+    <meta property="og:description" content="Professional Documents Center support for organizing, preparing and managing business documents for registrations, marketplace onboarding and online business needs.">
+    <meta property="og:url" content="https://stylemycatalog.in/documents-center.php">
+    <meta property="og:site_name" content="StyleMyCatalog">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/menu-style.css">
+
+    <style>
+        /* =========================================================
+           DOCUMENTS CENTER — CREATIVE PAGE
+           ========================================================= */
+
+        .documents-page {
+            overflow-x: hidden;
+        }
+
+        .documents-page .hero {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+        }
+
+        .documents-page .hero::before {
+            content: "";
+            position: absolute;
+            width: 560px;
+            height: 560px;
+            right: -210px;
+            top: -230px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(62, 99, 255, .15), rgba(95, 126, 255, .05) 42%, transparent 72%);
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .documents-page .hero::after {
+            content: "";
+            position: absolute;
+            width: 420px;
+            height: 420px;
+            left: -230px;
+            bottom: -250px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(51, 201, 171, .13), transparent 70%);
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .documents-hero-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.02fr) minmax(370px, .98fr);
+            gap: 55px;
+            align-items: center;
+        }
+
+        .documents-hero-copy {
+            min-width: 0;
+        }
+
+        .documents-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            padding: 9px 15px;
+            margin-bottom: 18px;
+            border: 1px solid #dce4ff;
+            border-radius: 999px;
+            background: #f4f6ff;
+            color: #385bd8;
+            font-size: .82rem;
+            font-weight: 800;
+        }
+
+        .documents-badge span {
+            width: 8px;
+            height: 8px;
+            flex: 0 0 8px;
+            border-radius: 50%;
+            background: #4264ef;
+            box-shadow: 0 0 0 5px rgba(66, 100, 239, .10);
+        }
+
+        .documents-hero-copy h1 {
+            margin: 0 0 20px;
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: clamp(2.25rem, 4.5vw, 4.2rem);
+            line-height: 1.05;
+            letter-spacing: -.045em;
+        }
+
+        .documents-hero-copy h1 em {
+            font-style: normal;
+            background: linear-gradient(90deg, #3458e8, #18a98f);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .documents-hero-copy > p {
+            max-width: 690px;
+            margin: 0 0 28px;
+            color: #606b7a;
+            font-size: 1.06rem;
+            line-height: 1.8;
+        }
+
+        /* ---------- BUTTON FIX ---------- */
+
+        .documents-page .documents-actions {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 13px;
+            width: 100%;
+        }
+
+        .documents-page .documents-actions a.btn,
+        .documents-page .documents-cta a.btn {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            vertical-align: middle !important;
+            min-height: 50px !important;
+            height: auto !important;
+            max-width: 100% !important;
+            padding: 13px 22px !important;
+            margin: 0 !important;
+            box-sizing: border-box !important;
+            border-radius: 12px !important;
+            font-family: "DM Sans", sans-serif !important;
+            font-size: .94rem !important;
+            font-weight: 800 !important;
+            line-height: 1.25 !important;
+            letter-spacing: 0 !important;
+            text-align: center !important;
+            text-decoration: none !important;
+            white-space: normal !important;
+            opacity: 1 !important;
+            visibility: visible !important;
+            overflow: visible !important;
+            cursor: pointer !important;
+            transition: transform .2s ease, box-shadow .2s ease, background .2s ease, color .2s ease !important;
+        }
+
+        .documents-page .documents-actions a.btn-primary {
+            color: #fff !important;
+            background: linear-gradient(135deg, #3458e8 0%, #5476f4 100%) !important;
+            border: 1px solid #3458e8 !important;
+            box-shadow: 0 13px 28px rgba(52, 88, 232, .22) !important;
+        }
+
+        .documents-page .documents-actions a.btn-secondary {
+            color: #273142 !important;
+            background: #fff !important;
+            border: 1px solid #dfe4eb !important;
+            box-shadow: 0 8px 18px rgba(30, 38, 52, .07) !important;
+        }
+
+        .documents-page .documents-actions a.btn-primary:hover {
+            color: #fff !important;
+            transform: translateY(-2px);
+            background: linear-gradient(135deg, #294bd2 0%, #486be8 100%) !important;
+            box-shadow: 0 17px 32px rgba(52, 88, 232, .28) !important;
+        }
+
+        .documents-page .documents-actions a.btn-secondary:hover {
+            color: #3458e8 !important;
+            transform: translateY(-2px);
+            background: #f8f9ff !important;
+            border-color: #cfd8ff !important;
+        }
+
+        .documents-page .documents-cta a.btn-primary {
+            color: #3458e8 !important;
+            background: #fff !important;
+            border: 1px solid #fff !important;
+            box-shadow: 0 12px 25px rgba(0,0,0,.13) !important;
+        }
+
+        .documents-page .documents-cta a.btn-primary:hover {
+            color: #294bd2 !important;
+            background: #f4f6ff !important;
+            transform: translateY(-2px);
+        }
+
+        /* ---------- Document visual ---------- */
+
+        .documents-visual {
+            position: relative;
+            min-height: 490px;
+            display: grid;
+            place-items: center;
+        }
+
+        .document-scene {
+            position: relative;
+            width: min(430px, 90vw);
+            height: 440px;
+        }
+
+        .document-glow {
+            position: absolute;
+            inset: 25px 15px;
+            border-radius: 40px;
+            background: linear-gradient(145deg, #f0f4ff, #f3fffb);
+            transform: rotate(-4deg);
+            box-shadow: 0 30px 70px rgba(48, 66, 106, .12);
+        }
+
+        .document-sheet {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            width: 265px;
+            height: 340px;
+            transform: translate(-50%, -50%) rotate(3deg);
+            border: 1px solid #e3e8f0;
+            border-radius: 20px;
+            background: #fff;
+            box-shadow: 0 28px 55px rgba(40, 51, 72, .16);
+            padding: 26px;
+            box-sizing: border-box;
+        }
+
+        .document-sheet::before {
+            content: "";
+            position: absolute;
+            width: 55px;
+            height: 55px;
+            right: 24px;
+            top: 25px;
+            border-radius: 15px;
+            background: #edf1ff;
+        }
+
+        .sheet-logo {
+            width: 95px;
+            height: 12px;
+            border-radius: 8px;
+            background: #dce4ff;
+            margin-bottom: 27px;
+        }
+
+        .sheet-title {
+            width: 155px;
+            height: 15px;
+            border-radius: 8px;
+            background: #34415c;
+            margin-bottom: 21px;
+        }
+
+        .sheet-line {
+            height: 9px;
+            border-radius: 8px;
+            background: #e9edf3;
+            margin: 11px 0;
+        }
+
+        .sheet-line.short { width: 63%; }
+        .sheet-line.medium { width: 82%; }
+
+        .sheet-box {
+            margin-top: 24px;
+            height: 70px;
+            border-radius: 14px;
+            background: #f5f7fb;
+            border: 1px solid #e8ecf2;
+        }
+
+        .sheet-check {
+            position: absolute;
+            right: 31px;
+            top: 93px;
+            width: 43px;
+            height: 43px;
+            display: grid;
+            place-items: center;
+            border-radius: 13px;
+            background: #4264ef;
+            color: #fff;
+            font-size: 1.2rem;
+            font-weight: 900;
+        }
+
+        .document-chip {
+            position: absolute;
+            z-index: 4;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 15px;
+            border: 1px solid #e8ecf2;
+            border-radius: 16px;
+            background: #fff;
+            box-shadow: 0 15px 35px rgba(35, 45, 65, .11);
+            color: #273142;
+            font-size: .82rem;
+            font-weight: 800;
+            white-space: nowrap;
+        }
+
+        .document-chip-icon {
+            width: 36px;
+            height: 36px;
+            flex: 0 0 36px;
+            display: grid;
+            place-items: center;
+            border-radius: 11px;
+            background: #eff3ff;
+            color: #3458e8;
+            font-weight: 900;
+        }
+
+        .chip-one { left: -2%; top: 17%; }
+        .chip-two { right: -5%; top: 27%; }
+        .chip-three { left: 1%; bottom: 19%; }
+        .chip-four { right: 1%; bottom: 12%; }
+
+        /* ---------- Trust ---------- */
+
+        .documents-trust {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0,1fr));
+            gap: 14px;
+            margin-top: 45px;
+        }
+
+        .documents-trust-card {
+            min-width: 0;
+            padding: 19px 20px;
+            border: 1px solid #edf0f4;
+            border-radius: 18px;
+            background: #fff;
+            box-shadow: 0 9px 28px rgba(27,34,47,.05);
+        }
+
+        .documents-trust-card strong {
+            display: block;
+            margin-bottom: 5px;
+            font-family: "Plus Jakarta Sans", sans-serif;
+        }
+
+        .documents-trust-card span {
+            color: #707987;
+            font-size: .86rem;
+            line-height: 1.5;
+        }
+
+        /* ---------- Sections ---------- */
+
+        .documents-section-head {
+            max-width: 760px;
+            margin: 0 auto 42px;
+            text-align: center;
+        }
+
+        .documents-kicker {
+            margin-bottom: 10px;
+            color: #3458e8;
+            font-size: .76rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: .13em;
+        }
+
+        .documents-section-head h2 {
+            margin: 0 0 13px;
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: clamp(1.9rem,3vw,3rem);
+            line-height: 1.15;
+            letter-spacing: -.035em;
+        }
+
+        .documents-section-head p {
+            margin: 0;
+            color: #697382;
+            line-height: 1.75;
+        }
+
+        .documents-feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3,minmax(0,1fr));
+            gap: 18px;
+        }
+
+        .documents-feature {
+            min-width: 0;
+            padding: 27px;
+            border: 1px solid #e9edf3;
+            border-radius: 22px;
+            background: linear-gradient(145deg,#fff,#f9fbff);
+            transition: transform .2s ease, box-shadow .2s ease;
+        }
+
+        .documents-feature:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 18px 38px rgba(27,34,47,.08);
+        }
+
+        .feature-icon {
+            width: 48px;
+            height: 48px;
+            display: grid;
+            place-items: center;
+            margin-bottom: 18px;
+            border-radius: 15px;
+            background: #eff3ff;
+            color: #3458e8;
+            font-weight: 900;
+        }
+
+        .documents-feature h3 {
+            margin: 0 0 9px;
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: 1.08rem;
+        }
+
+        .documents-feature p {
+            margin: 0;
+            color: #687281;
+            font-size: .93rem;
+            line-height: 1.7;
+        }
+
+        /* ---------- Use cases ---------- */
+
+        .documents-use-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .documents-use-card {
+            position: relative;
+            overflow: hidden;
+            padding: 30px;
+            border-radius: 24px;
+            border: 1px solid #e8ecf3;
+            background: #fff;
+        }
+
+        .documents-use-card::after {
+            content: "";
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            right: -55px;
+            bottom: -70px;
+            border-radius: 50%;
+            background: #f1f4ff;
+        }
+
+        .use-label {
+            display: inline-block;
+            margin-bottom: 12px;
+            color: #3458e8;
+            font-size: .75rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: .1em;
+        }
+
+        .documents-use-card h3 {
+            margin: 0 0 10px;
+            font-family: "Plus Jakarta Sans", sans-serif;
+        }
+
+        .documents-use-card p {
+            max-width: 580px;
+            margin: 0;
+            color: #687281;
+            line-height: 1.7;
+        }
+
+        /* ---------- Process ---------- */
+
+        .documents-process {
+            display: grid;
+            grid-template-columns: repeat(4,minmax(0,1fr));
+            gap: 20px;
+        }
+
+        .documents-process-step {
+            position: relative;
+            text-align: center;
+        }
+
+        .process-number {
+            width: 64px;
+            height: 64px;
+            display: grid;
+            place-items: center;
+            margin: 0 auto 17px;
+            border-radius: 20px;
+            background: #fff;
+            border: 2px solid #cdd7ff;
+            box-shadow: 0 8px 22px rgba(52,88,232,.09);
+            color: #3458e8;
+            font-weight: 900;
+        }
+
+        .documents-process-step h3 {
+            margin: 0 0 7px;
+            font-size: 1rem;
+        }
+
+        .documents-process-step p {
+            margin: 0;
+            color: #707987;
+            font-size: .88rem;
+            line-height: 1.6;
+        }
+
+        /* ---------- Note ---------- */
+
+        .documents-note {
+            margin-top: 40px;
+            padding: 22px 24px;
+            border: 1px solid #dfe6ff;
+            border-radius: 20px;
+            background: #f6f8ff;
+            color: #596272;
+            line-height: 1.7;
+        }
+
+        .documents-note strong {
+            color: #273142;
+        }
+
+        /* ---------- FAQ ---------- */
+
+        .documents-faq {
+            display: grid;
+            grid-template-columns: repeat(2,minmax(0,1fr));
+            gap: 14px;
+        }
+
+        .documents-faq details {
+            padding: 18px 20px;
+            border: 1px solid #e9edf2;
+            border-radius: 17px;
+            background: #fff;
+        }
+
+        .documents-faq summary {
+            cursor: pointer;
+            list-style: none;
+            font-weight: 800;
+            line-height: 1.5;
+        }
+
+        .documents-faq summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .documents-faq p {
+            margin: 12px 0 0;
+            color: #6b7482;
+            font-size: .92rem;
+            line-height: 1.7;
+        }
+
+        /* ---------- CTA ---------- */
+
+        .documents-cta {
+            position: relative;
+            overflow: hidden;
+            padding: 48px;
+            border-radius: 30px;
+            background: linear-gradient(135deg,#202638,#273c6f);
+            color: #fff;
+        }
+
+        .documents-cta::before {
+            content: "";
+            position: absolute;
+            width: 320px;
+            height: 320px;
+            right: -100px;
+            top: -150px;
+            border-radius: 50%;
+            background: rgba(83,118,244,.18);
+        }
+
+        .documents-cta::after {
+            content: "";
+            position: absolute;
+            width: 220px;
+            height: 220px;
+            right: 180px;
+            bottom: -150px;
+            border-radius: 50%;
+            background: rgba(35,196,169,.12);
+        }
+
+        .documents-cta-content {
+            position: relative;
+            z-index: 2;
+            max-width: 760px;
+        }
+
+        .documents-cta h2 {
+            margin: 0 0 12px;
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: clamp(1.8rem,3vw,2.8rem);
+            line-height: 1.15;
+            letter-spacing: -.035em;
+        }
+
+        .documents-cta p {
+            margin: 0 0 23px;
+            color: #d7dce8;
+            line-height: 1.7;
+        }
+
+        /* ---------- Responsive ---------- */
+
+        @media (max-width: 1000px) {
+            .documents-hero-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .documents-hero-copy {
+                max-width: 820px;
+            }
+
+            .documents-visual {
+                min-height: 430px;
+            }
+
+            .documents-trust,
+            .documents-feature-grid {
+                grid-template-columns: repeat(2,minmax(0,1fr));
+            }
+
+            .documents-process {
+                grid-template-columns: repeat(2,minmax(0,1fr));
+                gap: 32px 20px;
+            }
+
+            .documents-faq {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 650px) {
+            .documents-page .documents-actions {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .documents-page .documents-actions a.btn,
+            .documents-page .documents-cta a.btn-primary {
+                width: 100% !important;
+                min-width: 0 !important;
+                max-width: 100% !important;
+                min-height: 52px !important;
+                padding: 14px 18px !important;
+            }
+
+            .documents-trust,
+            .documents-feature-grid,
+            .documents-use-grid,
+            .documents-process {
+                grid-template-columns: 1fr;
+            }
+
+            .documents-visual {
+                min-height: 350px;
+                transform: scale(.82);
+                margin: -30px 0;
+            }
+
+            .document-chip {
+                padding: 9px 10px;
+                font-size: .70rem;
+            }
+
+            .document-chip-icon {
+                width: 29px;
+                height: 29px;
+                flex-basis: 29px;
+            }
+
+            .chip-one { left: -5%; }
+            .chip-two { right: -8%; }
+            .chip-three { left: -2%; }
+            .chip-four { right: -2%; }
+
+            .documents-cta {
+                padding: 32px 24px;
+            }
+        }
+    </style>
+
+    <script type="application/ld+json">
+    {
+        "@context":"https://schema.org",
+        "@type":"Service",
+        "name":"Documents Center Services",
+        "provider":{
+            "@type":"Organization",
+            "name":"StyleMyCatalog",
+            "url":"https://stylemycatalog.in"
+        },
+        "url":"https://stylemycatalog.in/documents-center.php",
+        "description":"Business document organization and preparation support for registrations, marketplace onboarding and online business needs.",
+        "areaServed":{
+            "@type":"Country",
+            "name":"India"
+        }
+    }
+    </script>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S2TKY0PX2T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-S2TKY0PX2T');
+</script>
+</head>
+
+<body class="documents-page">
+
+<header class="header" id="header">
+    <div class="container nav">
+
+        <a href="privacy-policy.html" class="logo" aria-label="StyleMyCatalog - Home">
+            <img src="assets/images/logo.png"
+                 alt="StyleMyCatalog - Your Complete eCommerce Growth Partner"
+                 width="230"
+                 height="80">
+        </a>
+
+        <button class="menu-btn"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="nav-links">
+            <i></i><i></i><i></i>
+        </button>
+
+        <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+
+            <a href="privacy-policy.html">Home</a>
+            <a href="services.php.html">Services</a>
+
+            <div class="nav-item-has-submenu">
+                <button type="button"
+                        class="nav-submenu-toggle"
+                        aria-expanded="false"
+                        aria-controls="marketplace-submenu">
+                    Marketplaces
+                    <span class="submenu-arrow"></span>
+                </button>
+
+                <div class="nav-submenu" id="marketplace-submenu">
+                    <a href="marketplaces.php.html">Marketplaces</a>
+                    <a href="amazon-cataloguing.php.html">Amazon</a>
+                    <a href="flipkart-cataloguing.php.html">Flipkart</a>
+                    <a href="meesho-cataloguing.php.html">Meesho</a>
+                    <a href="myntra-cataloguing.php.html">Myntra</a>
+                    <a href="ajio-cataloguing.php.html">AJIO</a>
+                    <a href="jiomart-cataloguing.php.html">JioMart</a>
+                    <a href="gem-cataloguing.php.html">GeM</a>
+                </div>
+            </div>
+
+            <a href="why-us.php.html">Why Us</a>
+            <a href="our-process.php.html">Our Process</a>
+            <a href="business-calculator.php.html">Business Calculator</a>
+            <a href="pricing.php.html">Price</a>
+            <a href="faq.php.html">FAQ</a>
+            <a href="contact.php.html">Contact</a>
+            <a class="nav-button" href="contact.php.html#contact-form">Get a Quote</a>
+
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container documents-hero-grid">
+
+            <div class="documents-hero-copy">
+
+                <div class="documents-badge">
+                    <span></span>
+                    Business Document Support
+                </div>
+
+                <h1>
+                    Your Documents.
+                    <em>Organized.</em>
+                    Ready.
+                </h1>
+
+                <p>
+                    Keep your business paperwork organized and easier to
+                    manage. StyleMyCatalog helps prepare, arrange and review
+                    business documents for registrations, marketplace
+                    onboarding and online business requirements.
+                </p>
+
+                <div class="documents-actions">
+
+                    <a href="contact.php.html#contact-form"
+                       class="btn btn-primary">
+                        Get Document Support
+                    </a>
+
+                    <a href="https://wa.me/917838333174?text=Hello%20StyleMyCatalog%2C%20I%20need%20Documents%20Center%20services."
+                       class="btn btn-secondary"
+                       target="_blank"
+                       rel="noopener">
+                        Chat on WhatsApp
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="documents-visual" aria-hidden="true">
+
+                <div class="document-scene">
+
+                    <div class="document-glow"></div>
+
+                    <div class="document-sheet">
+
+                        <div class="sheet-logo"></div>
+                        <div class="sheet-title"></div>
+
+                        <div class="sheet-line"></div>
+                        <div class="sheet-line medium"></div>
+                        <div class="sheet-line short"></div>
+                        <div class="sheet-line"></div>
+
+                        <div class="sheet-box"></div>
+
+                        <div class="sheet-check">✓</div>
+
+                    </div>
+
+                    <div class="document-chip chip-one">
+                        <span class="document-chip-icon">ID</span>
+                        Business Details
+                    </div>
+
+                    <div class="document-chip chip-two">
+                        <span class="document-chip-icon">DOC</span>
+                        Documents
+                    </div>
+
+                    <div class="document-chip chip-three">
+                        <span class="document-chip-icon">GST</span>
+                        Registrations
+                    </div>
+
+                    <div class="document-chip chip-four">
+                        <span class="document-chip-icon">✓</span>
+                        Ready to Use
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="container">
+
+            <div class="documents-trust">
+
+                <div class="documents-trust-card">
+                    <strong>Organize</strong>
+                    <span>Bring important business information together</span>
+                </div>
+
+                <div class="documents-trust-card">
+                    <strong>Prepare</strong>
+                    <span>Get documents structured for your requirement</span>
+                </div>
+
+                <div class="documents-trust-card">
+                    <strong>Review</strong>
+                    <span>Check key information before submission</span>
+                </div>
+
+                <div class="documents-trust-card">
+                    <strong>Support</strong>
+                    <span>Guidance for the next step of your process</span>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section">
+        <div class="container">
+
+            <div class="documents-section-head">
+                <div class="documents-kicker">Documents Center</div>
+                <h2>Everything Starts With the Right Information</h2>
+                <p>
+                    A well-organized document set makes registrations,
+                    onboarding and business processes easier to manage.
+                </p>
+            </div>
+
+            <div class="documents-feature-grid">
+
+                <article class="documents-feature">
+                    <div class="feature-icon">01</div>
+                    <h3>Document Organization</h3>
+                    <p>
+                        Help arranging your available business documents
+                        into a clear and manageable structure.
+                    </p>
+                </article>
+
+                <article class="documents-feature">
+                    <div class="feature-icon">02</div>
+                    <h3>Information Preparation</h3>
+                    <p>
+                        Organize names, addresses, business details and other
+                        information required for a specific application.
+                    </p>
+                </article>
+
+                <article class="documents-feature">
+                    <div class="feature-icon">03</div>
+                    <h3>Document Checklist Support</h3>
+                    <p>
+                        Understand which information or documents may be
+                        relevant before moving forward.
+                    </p>
+                </article>
+
+                <article class="documents-feature">
+                    <div class="feature-icon">04</div>
+                    <h3>File Readiness</h3>
+                    <p>
+                        Help preparing documents in an organized and usable
+                        manner for online processes.
+                    </p>
+                </article>
+
+                <article class="documents-feature">
+                    <div class="feature-icon">05</div>
+                    <h3>Detail Review</h3>
+                    <p>
+                        Review important details for consistency before you
+                        use the information in an application.
+                    </p>
+                </article>
+
+                <article class="documents-feature">
+                    <div class="feature-icon">06</div>
+                    <h3>Ongoing Business Support</h3>
+                    <p>
+                        Keep document-related requirements connected with
+                        registrations, listings and other online business needs.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- USE CASES -->
+    <section class="section">
+        <div class="container">
+
+            <div class="documents-section-head">
+                <div class="documents-kicker">Where It Helps</div>
+                <h2>One Document Center. Multiple Business Needs.</h2>
+                <p>
+                    Get structured document support for common online business
+                    and registration workflows.
+                </p>
+            </div>
+
+            <div class="documents-use-grid">
+
+                <article class="documents-use-card">
+                    <span class="use-label">Business Setup</span>
+                    <h3>Registration &amp; Onboarding</h3>
+                    <p>
+                        Organize business information and supporting documents
+                        for online registration and onboarding requirements.
+                    </p>
+                </article>
+
+                <article class="documents-use-card">
+                    <span class="use-label">eCommerce</span>
+                    <h3>Marketplace Requirements</h3>
+                    <p>
+                        Keep business information and relevant documents ready
+                        when setting up or managing marketplace accounts.
+                    </p>
+                </article>
+
+                <article class="documents-use-card">
+                    <span class="use-label">Compliance Support</span>
+                    <h3>GST &amp; Business Documents</h3>
+                    <p>
+                        Prepare and organize information that may be required
+                        for GST and other business-related processes.
+                    </p>
+                </article>
+
+                <article class="documents-use-card">
+                    <span class="use-label">Brand Support</span>
+                    <h3>Trademark &amp; Brand Information</h3>
+                    <p>
+                        Keep brand and business information organized for
+                        trademark search and related business support.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section">
+        <div class="container">
+
+            <div class="documents-section-head">
+                <div class="documents-kicker">Our Process</div>
+                <h2>Simple. Structured. Ready for the Next Step.</h2>
+                <p>
+                    Our workflow keeps your document requirements clear from
+                    the first conversation to final preparation.
+                </p>
+            </div>
+
+            <div class="documents-process">
+
+                <div class="documents-process-step">
+                    <div class="process-number">01</div>
+                    <h3>Understand</h3>
+                    <p>
+                        Understand your business and the purpose for which
+                        documents are needed.
+                    </p>
+                </div>
+
+                <div class="documents-process-step">
+                    <div class="process-number">02</div>
+                    <h3>Collect</h3>
+                    <p>
+                        Identify and organize the information and documents
+                        available from your side.
+                    </p>
+                </div>
+
+                <div class="documents-process-step">
+                    <div class="process-number">03</div>
+                    <h3>Review</h3>
+                    <p>
+                        Review important details and arrange the information
+                        in a practical structure.
+                    </p>
+                </div>
+
+                <div class="documents-process-step">
+                    <div class="process-number">04</div>
+                    <h3>Proceed</h3>
+                    <p>
+                        Use the prepared information for your relevant
+                        registration or business process.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="documents-note">
+                <strong>Important:</strong>
+                Document requirements vary depending on the registration,
+                platform, business type and current process. Actual documents
+                and business information must be provided by the business owner.
+                Our service focuses on organization, preparation and support.
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+        <div class="container">
+
+            <div class="documents-section-head">
+                <div class="documents-kicker">FAQ</div>
+                <h2>Frequently Asked Questions</h2>
+            </div>
+
+            <div class="documents-faq">
+
+                <details>
+                    <summary>What is the Documents Center service?</summary>
+                    <p>
+                        It is a support service for organizing and preparing
+                        business information and documents for online
+                        registrations, onboarding and related processes.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Do you create official government documents?</summary>
+                    <p>
+                        We help organize and prepare information supplied by
+                        you. Official documents, certificates and approvals
+                        are issued by the relevant authorities or organizations.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Can this service help with GST registration?</summary>
+                    <p>
+                        Yes. Documents Center support can help organize the
+                        information required for your GST registration workflow.
+                        GST Registration is also available as a separate service.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Can you help with marketplace onboarding?</summary>
+                    <p>
+                        Yes. We can help organize business information and
+                        relevant documents for marketplace-related onboarding
+                        and support requirements.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Do I need to send my original documents?</summary>
+                    <p>
+                        No. Do not send original documents unless specifically
+                        required by the relevant authority or process. Share
+                        information and copies only through an appropriate,
+                        secure method.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Can I use the service for a new business?</summary>
+                    <p>
+                        Yes. New businesses can use document organization
+                        support while preparing for registrations, onboarding
+                        and other online business activities.
+                    </p>
+                </details>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section">
+        <div class="container">
+
+            <div class="documents-cta">
+
+                <div class="documents-cta-content">
+
+                    <h2>Have a Stack of Documents? Let's Organize It.</h2>
+
+                    <p>
+                        Tell us what you are trying to register, launch or
+                        manage. We'll help you understand the document
+                        requirements and organize the next steps.
+                    </p>
+
+                    <a href="contact.php.html#contact-form"
+                       class="btn btn-primary">
+                        Get Document Support
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container footer-grid">
+
+        <div>
+            <a href="privacy-policy.html" class="logo" aria-label="StyleMyCatalog - Home">
+                <img src="assets/images/logo-footer.png"
+                     alt="StyleMyCatalog - Your Complete eCommerce Growth Partner"
+                     width="300"
+                     height="100">
+            </a>
+
+            <p>
+                Cataloguing, listing, creative and marketplace support
+                for brands, sellers and manufacturers.
+            </p>
+        </div>
+
+        <div>
+            <h3>Cataloguing</h3>
+            <a href="amazon-cataloguing.php.html">Amazon Cataloguing</a>
+            <a href="flipkart-cataloguing.php.html">Flipkart Cataloguing</a>
+            <a href="meesho-cataloguing.php.html">Meesho Cataloguing</a>
+            <a href="services.php.html">Bulk Cataloguing</a>
+        </div>
+
+        <div>
+            <h3>Services</h3>
+            <a href="product-listing.php.html">Product Listing</a>
+            <a href="services.php.html">Product Design</a>
+            <a href="services.php.html">Account Management</a>
+            <a href="services.php.html">Advertising</a>
+        </div>
+
+        <div>
+            <h3>Contact</h3>
+            <a href="tel:+917838333174">+91 7838 333 174</a>
+            <a href="mailto:info@stylemycatalog.in">info@stylemycatalog.in</a>
+            <a href="contact.php.html#contact-form">Get a Quote</a>
+            <a href="sitemap.xml">Sitemap</a>
+        </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+        <span>
+            © 2026 StyleMyCatalog. All rights reserved.
+        </span>
+        <span>
+            Cataloguing • Listing • Marketplace Growth
+        </span>
+    </div>
+</footer>
+
+<!-- WhatsApp -->
+<a class="whatsapp-float"
+   href="https://wa.me/917838333174?text=Hello%20StyleMyCatalog%2C%20I%20need%20Documents%20Center%20services."
+   target="_blank"
+   rel="noopener"
+   aria-label="Chat with StyleMyCatalog on WhatsApp">
+    WA
+</a>
+
+<script src="assets/js/menu-main.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    document.body.style.overflowX = "hidden";
+});
+</script>
+
+</body>
+</html>

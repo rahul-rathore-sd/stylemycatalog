@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Welcome to StyleMyCatalog</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      background: linear-gradient(135deg, #6e8efb, #a777e3);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      font-family: "Poppins", sans-serif;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Navbar */
+    .navbar {
+      backdrop-filter: blur(12px);
+      background: rgba(255, 255, 255, 0.1);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .navbar-brand img {
+      height: 40px;
+      margin-right: 10px;
+    }
+
+    .nav-link {
+      color: #fff !important;
+      font-weight: 500;
+      margin-left: 10px;
+    }
+
+    .nav-link:hover {
+      color: #ffcb05 !important;
+    }
+
+    /* Welcome Section */
+    .welcome-section {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    h1 {
+      font-size: 3.2rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 0.5rem;
+      text-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    }
+
+    h3 {
+      font-size: 1.4rem;
+      font-weight: 400;
+      margin-bottom: 2.5rem;
+      opacity: 0.9;
+    }
+
+    /* Primary Button */
+    .btn-primary {
+      background-color: #fff;
+      color: #6e8efb;
+      border: none;
+      border-radius: 50px;
+      padding: 0.75rem 2.5rem;
+      font-size: 1.1rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      transition: 0.4s;
+      box-shadow: 0 4px 15px rgba(255,255,255,0.25);
+    }
+    .btn-primary:hover {
+      background-color: #ff3366;
+      color: #fff;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 25px rgba(255, 51, 102, 0.6);
+    }
+
+    /* White Transparent Button */
+    .btn-white-outline {
+      background: rgba(255,255,255,0.15);
+      border: 2px solid #fff;
+      color: #fff;
+      padding: 0.7rem 2.2rem;
+      border-radius: 50px;
+      font-weight: 600;
+      transition: 0.4s;
+      backdrop-filter: blur(8px);
+    }
+    .btn-white-outline:hover {
+      background:#fff;
+      color:#6e8efb;
+    }
+
+    /* Alert Box */
+    .alert-custom {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 25px 30px;
+      max-width: 450px;
+      margin-top: 2rem;
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.95rem;
+      background: rgba(0, 0, 0, 0.3);
+      letter-spacing: 0.5px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.php.html#">
+      <img src="logo.webp" alt="Logo">
+    </a>
+
+    <button class="navbar-toggler text-white border-white" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      ☰
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav">
+          
+           <!-- Customer Login -->
+        <li class="nav-item">
+          <a class="nav-link" href="customer-login.php.html">Customer Login</a>
+        </li>
+
+        <!-- Track Order -->
+        <li class="nav-item">
+          <a class="nav-link" href="track.php.html">Track Order</a>
+        </li>
+
+        <!-- Services Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="index.php.html#" role="button" data-bs-toggle="dropdown">Services</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item text-white" href="gst-registration.php.html">GST Registration</a></li>
+            <li><a class="dropdown-item text-white" href="fssai-registration.php.html">FSSAI Registration</a></li>
+            <li><a class="dropdown-item text-white" href="income-tax-registration.php.html">Income Tax Filing</a></li>
+            <li><a class="dropdown-item text-white" href="logo-design.php.html">Logo Designing</a></li>
+            <li><a class="dropdown-item text-white" href="website-development.php.html">Website Development</a></li>
+            <li><a class="dropdown-item text-white" href="trademark-registration.php.html">Trademark Registration</a></li>
+          </ul>
+        </li>
+
+<style>/* FIX for dropdown white background */
+.dropdown-menu,
+.dropdown-menu.show {
+    background: rgba(0, 0, 0, 0.35) !important;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.dropdown-item {
+    color: #fff !important;
+}
+
+.dropdown-item:hover {
+    background: rgba(255,255,255,0.3) !important;
+    color:#fff !important;
+}
+</style>
+       
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- Welcome Section -->
+<section class="welcome-section">
+  <h1>Welcome to StyleMyCatalog</h1>
+  <h3>Your trusted partner for business registration, branding & development.</h3>
+
+  <div class="d-flex gap-3 flex-wrap justify-content-center">
+
+    <!-- Customer Login -->
+    <a href="customer-login.php.html" class="btn-primary">Customer Login</a>
+
+    <!-- Track Order -->
+    <a href="track.php.html" class="btn-white-outline">Track Order Status</a>
+
+  </div>
+
+  <div class="alert-custom">
+    <p>Are you an admin? Click below to access admin login.</p>
+    <a href="admin-login.php.html" class="btn-primary btn-lg mt-2">Admin Login</a>
+  </div>
+  
+  <div class="alert-custom text-center">
+
+  <p style="margin:0; font-size:1.1rem;">
+    If you are not authorized,
+    <a href="../privacy-policy.html" 
+       class="btn btn-light btn-sm"
+       style="color:#6e8efb; font-weight:700; padding:6px 18px; border-radius:30px; margin-left:8px;">
+       Go Back to Homepage
+    </a>
+  </p>
+
+</div>
+
+  
+</section>
+
+
+<!-- Footer -->
+<footer>
+  © <script>document.write(new Date().getFullYear());</script> StyleMyCatalog. All rights reserved.
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

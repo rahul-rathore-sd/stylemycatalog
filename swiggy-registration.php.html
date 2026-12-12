@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Swiggy Registration Services | Restaurant Registration Support | StyleMyCatalog</title>
+    <meta name="description" content="Professional Swiggy registration support for restaurants, cloud kitchens and food businesses. Get help preparing business details, documents and application information.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="swiggy-registration.php.html">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Swiggy Registration Services | Restaurant Registration Support | StyleMyCatalog">
+    <meta property="og:description" content="Professional Swiggy registration support for restaurants, cloud kitchens and food businesses. Get help preparing business details, documents and application information.">
+    <meta property="og:url" content="https://stylemycatalog.in/swiggy-registration.php">
+    <meta property="og:site_name" content="StyleMyCatalog">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Existing website CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/menu-style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S2TKY0PX2T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-S2TKY0PX2T');
+</script>
+    <style>
+        /* =========================================================
+           SWIGGY REGISTRATION PAGE
+           Page-specific CSS
+           ========================================================= */
+
+        .swiggy-page {
+            overflow-x: hidden;
+        }
+
+        /* ---------- Hero ---------- */
+
+        .swiggy-page .hero {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+        }
+
+        .swiggy-page .hero::before {
+            content: "";
+            position: absolute;
+            width: 560px;
+            height: 560px;
+            border-radius: 50%;
+            right: -190px;
+            top: -210px;
+            background: radial-gradient(
+                circle,
+                rgba(255, 82, 82, 0.17) 0%,
+                rgba(255, 116, 61, 0.07) 42%,
+                transparent 72%
+            );
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .swiggy-page .hero::after {
+            content: "";
+            position: absolute;
+            width: 430px;
+            height: 430px;
+            border-radius: 50%;
+            left: -220px;
+            bottom: -250px;
+            background: radial-gradient(
+                circle,
+                rgba(255, 173, 94, 0.13) 0%,
+                transparent 70%
+            );
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .swiggy-hero-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.05fr) minmax(360px, 0.95fr);
+            gap: 50px;
+            align-items: center;
+        }
+
+        .swiggy-hero-copy {
+            min-width: 0;
+        }
+
+        .swiggy-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            padding: 9px 15px;
+            border-radius: 999px;
+            background: #fff2ee;
+            border: 1px solid #ffd9ce;
+            color: #d83b3b;
+            font-weight: 800;
+            font-size: 0.82rem;
+            margin-bottom: 19px;
+        }
+
+        .swiggy-badge span {
+            width: 8px;
+            height: 8px;
+            flex: 0 0 8px;
+            border-radius: 50%;
+            background: #ef3d3d;
+            box-shadow: 0 0 0 5px rgba(239, 61, 61, 0.10);
+        }
+
+        .swiggy-hero-copy h1 {
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: clamp(2.25rem, 4.5vw, 4.35rem);
+            line-height: 1.05;
+            letter-spacing: -0.045em;
+            margin: 0 0 20px;
+        }
+
+        .swiggy-hero-copy h1 em {
+            font-style: normal;
+            background: linear-gradient(90deg, #ef3d3d, #ff8b3d);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .swiggy-hero-copy p {
+            max-width: 690px;
+            margin: 0 0 28px;
+            color: #5f6877;
+            font-size: 1.06rem;
+            line-height: 1.8;
+        }
+
+        /* =========================================================
+           BUTTON FIX
+           Strong page-specific selectors prevent style.css from
+           making buttons invisible or clipping their text.
+           ========================================================= */
+
+        .swiggy-page .swiggy-actions {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 13px;
+            width: 100%;
+        }
+
+        .swiggy-page .swiggy-actions a.btn,
+        .swiggy-page .swiggy-cta a.btn,
+        .swiggy-page a.swiggy-btn {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            vertical-align: middle !important;
+            min-height: 50px !important;
+            height: auto !important;
+            padding: 13px 22px !important;
+            margin: 0 !important;
+            border-radius: 12px !important;
+            border: 1px solid transparent !important;
+            box-sizing: border-box !important;
+            font-family: "DM Sans", sans-serif !important;
+            font-size: 0.94rem !important;
+            font-weight: 800 !important;
+            line-height: 1.25 !important;
+            letter-spacing: 0 !important;
+            text-align: center !important;
+            text-decoration: none !important;
+            white-space: normal !important;
+            opacity: 1 !important;
+            visibility: visible !important;
+            overflow: visible !important;
+            cursor: pointer !important;
+            transition:
+                transform 0.2s ease,
+                box-shadow 0.2s ease,
+                background 0.2s ease,
+                color 0.2s ease !important;
+        }
+
+        .swiggy-page .swiggy-actions a.btn-primary {
+            color: #ffffff !important;
+            background: linear-gradient(135deg, #e93636 0%, #ff743d 100%) !important;
+            border-color: #e93636 !important;
+            box-shadow: 0 12px 26px rgba(239, 61, 61, 0.22) !important;
+        }
+
+        .swiggy-page .swiggy-actions a.btn-secondary {
+            color: #252b35 !important;
+            background: #ffffff !important;
+            border-color: #dfe4ea !important;
+            box-shadow: 0 8px 18px rgba(30, 38, 52, 0.07) !important;
+        }
+
+        .swiggy-page .swiggy-actions a.btn-primary:hover {
+            color: #ffffff !important;
+            background: linear-gradient(135deg, #d92d2d 0%, #f56632 100%) !important;
+            transform: translateY(-2px);
+            box-shadow: 0 16px 30px rgba(239, 61, 61, 0.28) !important;
+        }
+
+        .swiggy-page .swiggy-actions a.btn-secondary:hover {
+            color: #ef3d3d !important;
+            background: #fff8f5 !important;
+            border-color: #ffcfc3 !important;
+            transform: translateY(-2px);
+        }
+
+        .swiggy-page .swiggy-cta a.btn-primary {
+            color: #df3b3b !important;
+            background: #ffffff !important;
+            border-color: #ffffff !important;
+            box-shadow: 0 12px 26px rgba(0, 0, 0, 0.13) !important;
+        }
+
+        .swiggy-page .swiggy-cta a.btn-primary:hover {
+            color: #c92e2e !important;
+            background: #fff5f1 !important;
+            transform: translateY(-2px);
+        }
+
+        /* ---------- Hero visual ---------- */
+
+        .swiggy-visual {
+            position: relative;
+            min-height: 480px;
+            display: grid;
+            place-items: center;
+        }
+
+        .swiggy-orbit {
+            position: relative;
+            width: min(440px, 92vw);
+            aspect-ratio: 1;
+            border-radius: 50%;
+            background:
+                radial-gradient(
+                    circle at 50% 45%,
+                    #ffffff 0 25%,
+                    #fff7f2 44%,
+                    #ffe9e0 70%,
+                    #ffffff 71%
+                );
+            border: 1px solid rgba(239, 61, 61, 0.10);
+            box-shadow: 0 28px 70px rgba(41, 48, 61, 0.12);
+        }
+
+        .swiggy-orbit::before,
+        .swiggy-orbit::after {
+            content: "";
+            position: absolute;
+            border-radius: 50%;
+            border: 1px dashed rgba(239, 61, 61, 0.20);
+        }
+
+        .swiggy-orbit::before {
+            inset: 12%;
+        }
+
+        .swiggy-orbit::after {
+            inset: 24%;
+            border-color: rgba(255, 116, 61, 0.18);
+        }
+
+        .swiggy-core {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            width: 154px;
+            min-height: 154px;
+            padding: 20px;
+            box-sizing: border-box;
+            border-radius: 38px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(145deg, #ef3d3d, #ff7b3f);
+            color: #ffffff;
+            box-shadow: 0 22px 40px rgba(239, 61, 61, 0.28);
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-weight: 800;
+            text-align: center;
+            z-index: 2;
+        }
+
+        .swiggy-core small {
+            display: block;
+            margin-top: 5px;
+            font: 600 0.72rem/1.4 "DM Sans", sans-serif;
+            opacity: 0.92;
+        }
+
+        .orbit-card {
+            position: absolute;
+            z-index: 3;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 15px;
+            background: #ffffff;
+            border: 1px solid #edf0f4;
+            border-radius: 16px;
+            box-shadow: 0 14px 35px rgba(35, 43, 56, 0.11);
+            color: #252b35;
+            font-size: 0.84rem;
+            font-weight: 800;
+            line-height: 1.2;
+            white-space: nowrap;
+        }
+
+        .orbit-icon {
+            width: 35px;
+            height: 35px;
+            flex: 0 0 35px;
+            display: grid;
+            place-items: center;
+            border-radius: 11px;
+            background: #fff1ed;
+            color: #ef3d3d;
+            font-weight: 900;
+        }
+
+        .orbit-one { left: -2%; top: 22%; }
+        .orbit-two { right: -5%; top: 34%; }
+        .orbit-three { left: 7%; bottom: 17%; }
+        .orbit-four { right: 4%; bottom: 12%; }
+
+        /* ---------- Trust cards ---------- */
+
+        .swiggy-trust {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 14px;
+            margin-top: 45px;
+        }
+
+        .swiggy-trust-card {
+            min-width: 0;
+            padding: 19px 20px;
+            border: 1px solid #edf0f4;
+            border-radius: 18px;
+            background: #ffffff;
+            box-shadow: 0 9px 28px rgba(27, 34, 47, 0.05);
+        }
+
+        .swiggy-trust-card strong {
+            display: block;
+            margin-bottom: 5px;
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: 1rem;
+        }
+
+        .swiggy-trust-card span {
+            color: #707987;
+            font-size: 0.86rem;
+            line-height: 1.5;
+        }
+
+        /* ---------- Sections ---------- */
+
+        .swiggy-section-head {
+            max-width: 760px;
+            margin: 0 auto 42px;
+            text-align: center;
+        }
+
+        .section-kicker {
+            margin-bottom: 10px;
+            color: #ef3d3d;
+            font-size: 0.76rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.13em;
+        }
+
+        .swiggy-section-head h2 {
+            margin: 0 0 13px;
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: clamp(1.9rem, 3vw, 3rem);
+            line-height: 1.15;
+            letter-spacing: -0.035em;
+        }
+
+        .swiggy-section-head p {
+            margin: 0;
+            color: #697382;
+            line-height: 1.75;
+        }
+
+        .swiggy-feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .swiggy-feature {
+            min-width: 0;
+            padding: 27px;
+            border-radius: 22px;
+            border: 1px solid #eceff3;
+            background: linear-gradient(145deg, #ffffff, #fffaf8);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .swiggy-feature:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 18px 38px rgba(27, 34, 47, 0.08);
+        }
+
+        .feature-num {
+            width: 43px;
+            height: 43px;
+            display: grid;
+            place-items: center;
+            margin-bottom: 19px;
+            border-radius: 13px;
+            background: #fff0eb;
+            color: #ef3d3d;
+            font-weight: 900;
+        }
+
+        .swiggy-feature h3 {
+            margin: 0 0 9px;
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: 1.1rem;
+        }
+
+        .swiggy-feature p {
+            margin: 0;
+            color: #687281;
+            font-size: 0.93rem;
+            line-height: 1.7;
+        }
+
+        /* ---------- Process ---------- */
+
+        .swiggy-flow {
+            position: relative;
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .swiggy-flow::before {
+            content: "";
+            position: absolute;
+            left: 9%;
+            right: 9%;
+            top: 31px;
+            border-top: 1px dashed #f0a79a;
+            z-index: 0;
+        }
+
+        .flow-step {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+        }
+
+        .flow-dot {
+            width: 64px;
+            height: 64px;
+            display: grid;
+            place-items: center;
+            margin: 0 auto 18px;
+            border-radius: 20px;
+            background: #ffffff;
+            border: 2px solid #ffb3a4;
+            box-shadow: 0 8px 22px rgba(239, 61, 61, 0.09);
+            color: #ef3d3d;
+            font-weight: 900;
+        }
+
+        .flow-step h3 {
+            margin: 0 0 7px;
+            font-size: 1rem;
+        }
+
+        .flow-step p {
+            margin: 0;
+            color: #707987;
+            font-size: 0.88rem;
+            line-height: 1.6;
+        }
+
+        .swiggy-note {
+            margin-top: 42px;
+            padding: 22px 24px;
+            border-radius: 20px;
+            background: #fff7f3;
+            border: 1px solid #ffe0d5;
+            color: #596272;
+            line-height: 1.7;
+        }
+
+        .swiggy-note strong {
+            color: #242a34;
+        }
+
+        /* ---------- FAQ ---------- */
+
+        .swiggy-faq {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+
+        .swiggy-faq details {
+            border: 1px solid #e9edf2;
+            border-radius: 17px;
+            padding: 18px 20px;
+            background: #ffffff;
+        }
+
+        .swiggy-faq summary {
+            cursor: pointer;
+            list-style: none;
+            font-weight: 800;
+            line-height: 1.5;
+        }
+
+        .swiggy-faq summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .swiggy-faq p {
+            margin: 12px 0 0;
+            color: #6b7482;
+            font-size: 0.92rem;
+            line-height: 1.7;
+        }
+
+        /* ---------- CTA ---------- */
+
+        .swiggy-cta {
+            position: relative;
+            overflow: hidden;
+            padding: 48px;
+            border-radius: 30px;
+            background: linear-gradient(135deg, #211f25, #3b2424);
+            color: #ffffff;
+        }
+
+        .swiggy-cta::after {
+            content: "";
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            right: -90px;
+            top: -130px;
+            border-radius: 50%;
+            background: rgba(255, 116, 61, 0.17);
+            pointer-events: none;
+        }
+
+        .swiggy-cta-content {
+            position: relative;
+            z-index: 1;
+            max-width: 760px;
+        }
+
+        .swiggy-cta h2 {
+            margin: 0 0 12px;
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: clamp(1.8rem, 3vw, 2.8rem);
+            line-height: 1.15;
+            letter-spacing: -0.035em;
+        }
+
+        .swiggy-cta p {
+            margin: 0 0 23px;
+            color: #d8d1d1;
+            line-height: 1.7;
+        }
+
+        /* ---------- Responsive ---------- */
+
+        @media (max-width: 1000px) {
+            .swiggy-hero-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .swiggy-hero-copy {
+                max-width: 820px;
+            }
+
+            .swiggy-visual {
+                min-height: 410px;
+            }
+
+            .swiggy-trust,
+            .swiggy-feature-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .swiggy-flow {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 32px 20px;
+            }
+
+            .swiggy-flow::before {
+                display: none;
+            }
+
+            .swiggy-faq {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .swiggy-page .swiggy-actions {
+                align-items: stretch;
+                flex-direction: column;
+            }
+
+            .swiggy-page .swiggy-actions a.btn,
+            .swiggy-page .swiggy-cta a.btn-primary {
+                width: 100% !important;
+                min-width: 0 !important;
+                max-width: 100% !important;
+                min-height: 52px !important;
+                padding: 14px 18px !important;
+            }
+
+            .swiggy-trust,
+            .swiggy-feature-grid,
+            .swiggy-flow {
+                grid-template-columns: 1fr;
+            }
+
+            .swiggy-visual {
+                min-height: 350px;
+                transform: scale(0.82);
+                margin: -30px 0;
+            }
+
+            .orbit-card {
+                padding: 9px 10px;
+                font-size: 0.70rem;
+            }
+
+            .orbit-icon {
+                width: 28px;
+                height: 28px;
+                flex-basis: 28px;
+                border-radius: 9px;
+            }
+
+            .orbit-one { left: -5%; }
+            .orbit-two { right: -8%; }
+            .orbit-three { left: 0; }
+            .orbit-four { right: 0; }
+
+            .swiggy-cta {
+                padding: 32px 24px;
+            }
+        }
+    </style>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Swiggy Registration Services",
+        "provider": {
+            "@type": "Organization",
+            "name": "StyleMyCatalog",
+            "url": "https://stylemycatalog.in"
+        },
+        "url": "https://stylemycatalog.in/swiggy-registration.php",
+        "description": "Swiggy registration support for restaurants, cloud kitchens and food businesses.",
+        "areaServed": {
+            "@type": "Country",
+            "name": "India"
+        }
+    }
+    </script>
+</head>
+
+<body class="swiggy-page">
+
+<header class="header" id="header">
+    <div class="container nav">
+        <a href="privacy-policy.html" class="logo" aria-label="StyleMyCatalog - Home">
+            <img src="assets/images/logo.png"
+                 alt="StyleMyCatalog - Your Complete eCommerce Growth Partner"
+                 width="230"
+                 height="80">
+        </a>
+
+        <button class="menu-btn"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="nav-links">
+            <i></i><i></i><i></i>
+        </button>
+
+        <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+            <a href="privacy-policy.html">Home</a>
+            <a href="services.php.html">Services</a>
+
+            <div class="nav-item-has-submenu">
+                <button type="button"
+                        class="nav-submenu-toggle"
+                        aria-expanded="false"
+                        aria-controls="marketplace-submenu">
+                    Marketplaces
+                    <span class="submenu-arrow"></span>
+                </button>
+
+                <div class="nav-submenu" id="marketplace-submenu">
+                    <a href="marketplaces.php.html">Marketplaces</a>
+                    <a href="amazon-cataloguing.php.html">Amazon</a>
+                    <a href="flipkart-cataloguing.php.html">Flipkart</a>
+                    <a href="meesho-cataloguing.php.html">Meesho</a>
+                    <a href="myntra-cataloguing.php.html">Myntra</a>
+                    <a href="ajio-cataloguing.php.html">AJIO</a>
+                    <a href="jiomart-cataloguing.php.html">JioMart</a>
+                    <a href="gem-cataloguing.php.html">GeM</a>
+                </div>
+            </div>
+
+            <a href="why-us.php.html">Why Us</a>
+            <a href="our-process.php.html">Our Process</a>
+            <a href="business-calculator.php.html">Business Calculator</a>
+            <a href="pricing.php.html">Price</a>
+            <a href="faq.php.html">FAQ</a>
+            <a href="contact.php.html">Contact</a>
+            <a class="nav-button" href="contact.php.html#contact-form">Get a Quote</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container swiggy-hero-grid">
+
+            <div class="swiggy-hero-copy">
+                <div class="swiggy-badge">
+                    <span></span>
+                    Food Business Registration Support
+                </div>
+
+                <h1>
+                    Get Your Food Business Ready for
+                    <em>Swiggy</em>
+                </h1>
+
+                <p>
+                    Professional Swiggy registration support for restaurants,
+                    cloud kitchens and food businesses. We help you organize
+                    business details, prepare information and move through
+                    the registration process with greater clarity.
+                </p>
+
+                <div class="swiggy-actions">
+                    <a href="contact.php.html#contact-form"
+                       class="btn btn-primary">
+                        Get Registration Support
+                    </a>
+
+                    <a href="https://wa.me/917838333174?text=Hello%20StyleMyCatalog%2C%20I%20need%20Swiggy%20registration%20support."
+                       class="btn btn-secondary"
+                       target="_blank"
+                       rel="noopener">
+                        Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="swiggy-visual" aria-hidden="true">
+                <div class="swiggy-orbit">
+
+                    <div class="swiggy-core">
+                        SWIGGY
+                        <small>Registration Support</small>
+                    </div>
+
+                    <div class="orbit-card orbit-one">
+                        <span class="orbit-icon">01</span>
+                        Business Details
+                    </div>
+
+                    <div class="orbit-card orbit-two">
+                        <span class="orbit-icon">02</span>
+                        Documents
+                    </div>
+
+                    <div class="orbit-card orbit-three">
+                        <span class="orbit-icon">03</span>
+                        Application
+                    </div>
+
+                    <div class="orbit-card orbit-four">
+                        <span class="orbit-icon">04</span>
+                        Follow-up
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <div class="container">
+            <div class="swiggy-trust">
+
+                <div class="swiggy-trust-card">
+                    <strong>Restaurant</strong>
+                    <span>Support for restaurant businesses</span>
+                </div>
+
+                <div class="swiggy-trust-card">
+                    <strong>Cloud Kitchen</strong>
+                    <span>Organize details for online food operations</span>
+                </div>
+
+                <div class="swiggy-trust-card">
+                    <strong>Documents</strong>
+                    <span>Keep required information structured</span>
+                </div>
+
+                <div class="swiggy-trust-card">
+                    <strong>Application Support</strong>
+                    <span>Guidance through the registration journey</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section">
+        <div class="container">
+
+            <div class="swiggy-section-head">
+                <div class="section-kicker">What We Help With</div>
+                <h2>A Cleaner Registration Journey for Your Food Business</h2>
+                <p>
+                    Instead of getting stuck between business information,
+                    documents and application steps, get structured support
+                    from preparation to submission guidance.
+                </p>
+            </div>
+
+            <div class="swiggy-feature-grid">
+
+                <article class="swiggy-feature">
+                    <div class="feature-num">01</div>
+                    <h3>Business Information</h3>
+                    <p>
+                        Help organizing restaurant, brand and contact details
+                        needed during the registration process.
+                    </p>
+                </article>
+
+                <article class="swiggy-feature">
+                    <div class="feature-num">02</div>
+                    <h3>Document Preparation</h3>
+                    <p>
+                        Guidance on arranging relevant business and identity
+                        documents in a clear, usable format.
+                    </p>
+                </article>
+
+                <article class="swiggy-feature">
+                    <div class="feature-num">03</div>
+                    <h3>Registration Assistance</h3>
+                    <p>
+                        Support with understanding application fields and
+                        preparing information before proceeding.
+                    </p>
+                </article>
+
+                <article class="swiggy-feature">
+                    <div class="feature-num">04</div>
+                    <h3>Profile Information</h3>
+                    <p>
+                        Review key business information so your submitted
+                        details are organized and consistent.
+                    </p>
+                </article>
+
+                <article class="swiggy-feature">
+                    <div class="feature-num">05</div>
+                    <h3>Issue Guidance</h3>
+                    <p>
+                        Practical guidance when you need help understanding
+                        a registration-related requirement or next step.
+                    </p>
+                </article>
+
+                <article class="swiggy-feature">
+                    <div class="feature-num">06</div>
+                    <h3>Related Business Support</h3>
+                    <p>
+                        Connect registration work with services such as GST
+                        registration, documents and marketplace support.
+                    </p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section">
+        <div class="container">
+
+            <div class="swiggy-section-head">
+                <div class="section-kicker">Our Process</div>
+                <h2>From Information to Application — Step by Step</h2>
+                <p>
+                    A simple four-stage workflow designed to keep your
+                    registration requirements clear and organized.
+                </p>
+            </div>
+
+            <div class="swiggy-flow">
+
+                <div class="flow-step">
+                    <div class="flow-dot">01</div>
+                    <h3>Understand</h3>
+                    <p>
+                        We understand your restaurant or food business
+                        and registration requirement.
+                    </p>
+                </div>
+
+                <div class="flow-step">
+                    <div class="flow-dot">02</div>
+                    <h3>Prepare</h3>
+                    <p>
+                        We help organize the information and documents
+                        needed for the process.
+                    </p>
+                </div>
+
+                <div class="flow-step">
+                    <div class="flow-dot">03</div>
+                    <h3>Review</h3>
+                    <p>
+                        Key details are checked for clarity and consistency
+                        before proceeding.
+                    </p>
+                </div>
+
+                <div class="flow-step">
+                    <div class="flow-dot">04</div>
+                    <h3>Proceed</h3>
+                    <p>
+                        Move ahead with the registration steps with better
+                        preparation and guidance.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="swiggy-note">
+                <strong>Important:</strong>
+                Registration requirements can vary based on the business,
+                location and platform process. We provide preparation and
+                application support; final approval and onboarding remain
+                subject to Swiggy's applicable policies and verification.
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+        <div class="container">
+
+            <div class="swiggy-section-head">
+                <div class="section-kicker">FAQ</div>
+                <h2>Common Questions About Swiggy Registration</h2>
+            </div>
+
+            <div class="swiggy-faq">
+
+                <details>
+                    <summary>Who can use Swiggy registration support?</summary>
+                    <p>
+                        Restaurants, cloud kitchens and other eligible food
+                        businesses can use our support to organize information
+                        and understand the registration process.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Do you provide the documents?</summary>
+                    <p>
+                        We help you organize and prepare the information and
+                        documents required from your side. Actual business
+                        documents must be provided by the business owner.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Can you help with GST registration too?</summary>
+                    <p>
+                        Yes. GST Registration is available as a separate
+                        StyleMyCatalog service and can be considered alongside
+                        your business setup requirements.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Does registration guarantee approval?</summary>
+                    <p>
+                        No. Approval, verification and onboarding are controlled
+                        by the platform and depend on its current requirements
+                        and review.
+                    </p>
+                </details>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section">
+        <div class="container">
+
+            <div class="swiggy-cta">
+                <div class="swiggy-cta-content">
+
+                    <h2>Ready to Take Your Food Business Online?</h2>
+
+                    <p>
+                        Tell us about your restaurant, cloud kitchen or food
+                        business. We'll help you understand the next steps and
+                        prepare your registration requirements.
+                    </p>
+
+                    <a href="contact.php.html#contact-form"
+                       class="btn btn-primary">
+                        Start Your Registration
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container footer-grid">
+
+        <div>
+            <a href="privacy-policy.html" class="logo" aria-label="StyleMyCatalog - Home">
+                <img src="assets/images/logo-footer.png"
+                     alt="StyleMyCatalog - Your Complete eCommerce Growth Partner"
+                     width="300"
+                     height="100">
+            </a>
+
+            <p>
+                Cataloguing, listing, creative and marketplace support
+                for brands, sellers and manufacturers.
+            </p>
+        </div>
+
+        <div>
+            <h3>Cataloguing</h3>
+            <a href="amazon-cataloguing.php.html">Amazon Cataloguing</a>
+            <a href="flipkart-cataloguing.php.html">Flipkart Cataloguing</a>
+            <a href="meesho-cataloguing.php.html">Meesho Cataloguing</a>
+            <a href="services.php.html">Bulk Cataloguing</a>
+        </div>
+
+        <div>
+            <h3>Services</h3>
+            <a href="product-listing.php.html">Product Listing</a>
+            <a href="services.php.html">Product Design</a>
+            <a href="services.php.html">Account Management</a>
+            <a href="services.php.html">Advertising</a>
+        </div>
+
+        <div>
+            <h3>Contact</h3>
+            <a href="tel:+917838333174">+91 7838 333 174</a>
+            <a href="mailto:info@stylemycatalog.in">info@stylemycatalog.in</a>
+            <a href="contact.php.html#contact-form">Get a Quote</a>
+            <a href="sitemap.xml">Sitemap</a>
+        </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+        <span>
+            © 2026 StyleMyCatalog. All rights reserved.
+        </span>
+        <span>
+            Cataloguing • Listing • Marketplace Growth
+        </span>
+    </div>
+</footer>
+
+<!-- WhatsApp -->
+<a class="whatsapp-float"
+   href="https://wa.me/917838333174?text=Hello%20StyleMyCatalog%2C%20I%20need%20Swiggy%20registration%20services."
+   target="_blank"
+   rel="noopener"
+   aria-label="Chat with StyleMyCatalog on WhatsApp">
+    WA
+</a>
+
+<!-- Existing website JS -->
+<script src="assets/js/menu-main.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    document.body.style.overflowX = "hidden";
+});
+</script>
+
+</body>
+</html>

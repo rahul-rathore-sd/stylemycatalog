@@ -1,0 +1,215 @@
+css
+/* ==============================
+   StyleMyCatalog Reusable Footer
+============================== */
+
+.footer {
+    background: #101a2b;
+    color: #d4dbea;
+    padding: 55px 0 0;
+    margin-top: 50px;
+    font-size: 14px;
+}
+
+.footer .container {
+    width: min(1440px, 92%);
+    margin-inline: auto;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr repeat(5, 1fr);
+    gap: 28px;
+    padding-bottom: 42px;
+}
+
+.footer-brand img {
+    display: block;
+    width: min(270px, 100%);
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.footer-brand p {
+    color: #b8c3d6;
+    line-height: 1.8;
+    margin: 0 0 18px;
+}
+
+.footer-contact {
+    display: grid;
+    gap: 11px;
+}
+
+.footer a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: color .2s ease;
+}
+
+.footer a:hover {
+    color: #60a5fa;
+}
+
+.footer-column h3 {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0 0 19px;
+}
+
+.footer-column a {
+    display: block;
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.footer-cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 25px 28px;
+    margin-bottom: 35px !important;
+    background: #192940;
+    border: 1px solid #2d4059;
+    border-radius: 14px;
+}
+
+.footer-cta h3 {
+    color: #ffffff;
+    margin: 0 0 8px;
+    font-size: 21px;
+}
+
+.footer-cta p {
+    margin: 0;
+    color: #b8c3d6;
+    line-height: 1.7;
+}
+
+.footer-cta-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.footer .footer-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 19px;
+    background: #2563eb;
+    color: #ffffff !important;
+    border: 1px solid #2563eb;
+    border-radius: 7px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.footer .footer-btn:hover {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+.footer .footer-btn-outline {
+    background: transparent;
+    border-color: #64748b;
+}
+
+.footer .footer-btn-outline:hover {
+    background: #24364d;
+    border-color: #94a3b8;
+}
+
+.footer-bottom {
+    border-top: 1px solid #2b394d;
+}
+
+.footer-bottom-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px 25px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.footer-bottom p {
+    margin: 0;
+    color: #9eacc1;
+    line-height: 1.7;
+}
+
+/* Tablet */
+@media (max-width: 1100px) {
+    .footer-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 32px 24px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+    .footer {
+        padding-top: 35px;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px 18px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-column h3 {
+        font-size: 15px;
+    }
+
+    .footer-column a {
+        font-size: 13px;
+    }
+
+    .footer-cta {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 22px 18px;
+    }
+
+    .footer-cta h3 {
+        font-size: 19px;
+    }
+
+    .footer-cta-buttons {
+        width: 100%;
+    }
+
+    .footer .footer-btn {
+        flex: 1;
+        white-space: normal;
+        text-align: center;
+    }
+
+    .footer-bottom-inner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 380px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-cta-buttons {
+        flex-direction: column;
+    }
+}

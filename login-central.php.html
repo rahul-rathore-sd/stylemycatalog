@@ -1,0 +1,1280 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Login | StyleMyCatalog    </title>
+
+    <meta
+        name="description"
+        content="Login to your StyleMyCatalog account as a Customer, Admin or Affiliate."
+    >
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S2TKY0PX2T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-S2TKY0PX2T');
+</script>
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family:
+                Inter,
+                Arial,
+                Helvetica,
+                sans-serif;
+
+            min-height: 100vh;
+
+            background:
+                radial-gradient(
+                    circle at top left,
+                    #dbeafe,
+                    transparent 35%
+                ),
+                linear-gradient(
+                    135deg,
+                    #f8fafc,
+                    #eef4ff
+                );
+
+            color: #172033;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        button,
+        input {
+            font-family: inherit;
+        }
+
+
+        /* =================================================
+           HEADER
+        ================================================= */
+
+        .header {
+            width: 100%;
+
+            padding: 22px 6%;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+
+            font-size: 22px;
+
+            font-weight: 900;
+
+            color: #172033;
+        }
+
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 12px;
+
+            color: white;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #2563eb,
+                    #38bdf8
+                );
+
+            box-shadow:
+                0 10px 25px
+                rgba(37, 99, 235, .22);
+        }
+
+        .logo span {
+            color: #2563eb;
+        }
+
+
+        .back-home {
+            color: #475569;
+
+            font-size: 14px;
+
+            font-weight: 700;
+        }
+
+        .back-home:hover {
+            color: #2563eb;
+        }
+
+
+        /* =================================================
+           MAIN
+        ================================================= */
+
+        .login-page {
+            min-height:
+                calc(100vh - 86px);
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            padding: 40px 20px 80px;
+        }
+
+
+        /* =================================================
+           MAIN BOX
+        ================================================= */
+
+        .login-container {
+
+            width: 100%;
+
+            max-width: 1080px;
+
+            min-height: 620px;
+
+            display: grid;
+
+            grid-template-columns:
+                .9fr 1.1fr;
+
+            background: white;
+
+            border-radius: 30px;
+
+            overflow: hidden;
+
+            box-shadow:
+                0 30px 80px
+                rgba(15, 23, 42, .12);
+
+            border:
+                1px solid #e5eaf1;
+        }
+
+
+        /* =================================================
+           LEFT PANEL
+        ================================================= */
+
+        .login-left {
+
+            position: relative;
+
+            overflow: hidden;
+
+            padding: 55px;
+
+            color: white;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    #0f172a,
+                    #172554,
+                    #2563eb
+                );
+
+            display: flex;
+
+            flex-direction: column;
+
+            justify-content: center;
+        }
+
+        .login-left::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 330px;
+            height: 330px;
+
+            border-radius: 50%;
+
+            right: -160px;
+            top: -140px;
+
+            border:
+                1px solid
+                rgba(255,255,255,.12);
+        }
+
+        .login-left::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 230px;
+            height: 230px;
+
+            border-radius: 50%;
+
+            left: -120px;
+            bottom: -100px;
+
+            border:
+                1px solid
+                rgba(125,211,252,.15);
+        }
+
+        .left-content {
+            position: relative;
+
+            z-index: 2;
+        }
+
+        .small-label {
+
+            display: inline-block;
+
+            padding: 8px 13px;
+
+            border-radius: 50px;
+
+            background:
+                rgba(255,255,255,.09);
+
+            border:
+                1px solid
+                rgba(255,255,255,.15);
+
+            color: #bfdbfe;
+
+            font-size: 11px;
+
+            font-weight: 800;
+
+            letter-spacing: .08em;
+
+            text-transform: uppercase;
+
+            margin-bottom: 25px;
+        }
+
+        .login-left h1 {
+
+            font-size:
+                clamp(34px, 4vw, 52px);
+
+            line-height: 1.08;
+
+            letter-spacing: -1.5px;
+
+            margin-bottom: 20px;
+        }
+
+        .login-left h1 span {
+            color: #7dd3fc;
+        }
+
+        .login-left p {
+
+            max-width: 420px;
+
+            color: #cbd5e1;
+
+            font-size: 16px;
+
+            line-height: 1.7;
+
+            margin-bottom: 30px;
+        }
+
+
+        /* =================================================
+           LEFT FEATURES
+        ================================================= */
+
+        .features {
+
+            display: grid;
+
+            gap: 14px;
+        }
+
+        .feature {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 12px;
+
+            color: #e2e8f0;
+
+            font-size: 14px;
+
+            font-weight: 700;
+        }
+
+        .feature-icon {
+
+            width: 30px;
+            height: 30px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 9px;
+
+            background:
+                rgba(255,255,255,.10);
+
+            color: #7dd3fc;
+        }
+
+
+        /* =================================================
+           RIGHT PANEL
+        ================================================= */
+
+        .login-right {
+
+            padding: 55px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+        }
+
+        .login-form-area {
+
+            width: 100%;
+
+            max-width: 460px;
+        }
+
+
+        /* =================================================
+           HEADING
+        ================================================= */
+
+        .form-heading {
+
+            text-align: center;
+
+            margin-bottom: 30px;
+        }
+
+        .form-heading h2 {
+
+            font-size: 32px;
+
+            letter-spacing: -.8px;
+
+            margin-bottom: 8px;
+        }
+
+        .form-heading p {
+
+            color: #64748b;
+
+            font-size: 14px;
+        }
+
+
+        /* =================================================
+           ACCOUNT TYPE BUTTONS
+        ================================================= */
+
+        .account-types {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 10px;
+
+            margin-bottom: 28px;
+        }
+
+        .account-type {
+
+            border: 1px solid #dbe3ef;
+
+            background: #f8fafc;
+
+            border-radius: 13px;
+
+            padding: 15px 8px;
+
+            cursor: pointer;
+
+            text-align: center;
+
+            transition: .25s ease;
+
+            color: #475569;
+
+            font-weight: 800;
+
+            font-size: 13px;
+        }
+
+        .account-type:hover {
+
+            border-color: #93c5fd;
+
+            background: #eff6ff;
+        }
+
+        .account-type.active {
+
+            background: #2563eb;
+
+            border-color: #2563eb;
+
+            color: white;
+
+            box-shadow:
+                0 8px 20px
+                rgba(37,99,235,.20);
+        }
+
+        .account-icon {
+
+            display: block;
+
+            font-size: 21px;
+
+            margin-bottom: 6px;
+        }
+
+
+        /* =================================================
+           SELECTED ACCOUNT
+        ================================================= */
+
+        .selected-account {
+
+            padding: 12px 15px;
+
+            margin-bottom: 20px;
+
+            border-radius: 10px;
+
+            background: #eff6ff;
+
+            color: #1d4ed8;
+
+            font-size: 13px;
+
+            font-weight: 700;
+
+            text-align: center;
+        }
+
+
+        /* =================================================
+           FORM
+        ================================================= */
+
+        .form-group {
+
+            margin-bottom: 17px;
+        }
+
+        .form-group label {
+
+            display: block;
+
+            margin-bottom: 7px;
+
+            color: #334155;
+
+            font-size: 13px;
+
+            font-weight: 800;
+        }
+
+        .input-box {
+
+            position: relative;
+        }
+
+        .input-box span {
+
+            position: absolute;
+
+            left: 14px;
+
+            top: 50%;
+
+            transform:
+                translateY(-50%);
+
+            color: #94a3b8;
+
+            font-size: 17px;
+        }
+
+        .form-control {
+
+            width: 100%;
+
+            height: 50px;
+
+            padding:
+                0 15px 0 43px;
+
+            border:
+                1px solid #dbe3ef;
+
+            border-radius: 11px;
+
+            outline: none;
+
+            font-size: 14px;
+
+            color: #172033;
+
+            background: #fff;
+
+            transition: .2s ease;
+        }
+
+        .form-control:focus {
+
+            border-color: #2563eb;
+
+            box-shadow:
+                0 0 0 4px
+                rgba(37,99,235,.09);
+        }
+
+
+        /* =================================================
+           OPTIONS
+        ================================================= */
+
+        .form-options {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            margin: 8px 0 22px;
+
+            font-size: 13px;
+        }
+
+        .remember {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 7px;
+
+            color: #64748b;
+        }
+
+        .forgot {
+
+            color: #2563eb;
+
+            font-weight: 700;
+        }
+
+
+        /* =================================================
+           LOGIN BUTTON
+        ================================================= */
+
+        .login-button {
+
+            width: 100%;
+
+            height: 52px;
+
+            border: 0;
+
+            border-radius: 12px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #2563eb,
+                    #1d4ed8
+                );
+
+            color: white;
+
+            font-size: 15px;
+
+            font-weight: 900;
+
+            cursor: pointer;
+
+            box-shadow:
+                0 12px 25px
+                rgba(37,99,235,.20);
+
+            transition: .25s ease;
+        }
+
+        .login-button:hover {
+
+            transform:
+                translateY(-2px);
+
+            box-shadow:
+                0 16px 30px
+                rgba(37,99,235,.25);
+        }
+
+
+        /* =================================================
+           REGISTER
+        ================================================= */
+
+        .register-text {
+
+            text-align: center;
+
+            color: #64748b;
+
+            font-size: 14px;
+
+            margin-top: 22px;
+        }
+
+        .register-text a {
+
+            color: #2563eb;
+
+            font-weight: 800;
+        }
+
+
+        /* =================================================
+           SECURITY
+        ================================================= */
+
+        .security-note {
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            gap: 7px;
+
+            margin-top: 24px;
+
+            color: #94a3b8;
+
+            font-size: 11px;
+        }
+
+
+        /* =================================================
+           FOOTER
+        ================================================= */
+
+        .footer {
+
+            text-align: center;
+
+            padding: 0 20px 25px;
+
+            color: #94a3b8;
+
+            font-size: 12px;
+        }
+
+
+        /* =================================================
+           RESPONSIVE
+        ================================================= */
+
+        @media (max-width: 850px) {
+
+            .login-container {
+
+                grid-template-columns: 1fr;
+
+            }
+
+            .login-left {
+
+                padding: 45px;
+
+                min-height: 380px;
+            }
+
+            .login-right {
+
+                padding: 45px 30px;
+            }
+
+        }
+
+
+        @media (max-width: 550px) {
+
+            .header {
+
+                padding:
+                    17px 5%;
+            }
+
+            .logo {
+
+                font-size: 18px;
+            }
+
+            .logo-icon {
+
+                width: 36px;
+                height: 36px;
+            }
+
+            .back-home {
+
+                font-size: 12px;
+            }
+
+            .login-page {
+
+                padding:
+                    20px 12px 50px;
+            }
+
+            .login-container {
+
+                border-radius: 20px;
+            }
+
+            .login-left {
+
+                padding: 35px 25px;
+            }
+
+            .login-left h1 {
+
+                font-size: 36px;
+            }
+
+            .login-right {
+
+                padding: 35px 20px;
+            }
+
+            .account-types {
+
+                gap: 6px;
+            }
+
+            .account-type {
+
+                padding: 12px 5px;
+
+                font-size: 11px;
+            }
+
+            .account-icon {
+
+                font-size: 18px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+====================================================== -->
+
+<header class="header">
+
+     <a href="privacy-policy.html" class="logo" aria-label="StyleMyCatalog - Home">
+    <img
+        src="assets/images/logo.png"
+        alt="StyleMyCatalog - Your Complete eCommerce Growth Partner"
+        width="270"
+        height="60"
+    >
+</a>
+
+    <a
+        href="index.php.html"
+        class="back-home"
+    >
+        ← Back to Website
+    </a>
+
+</header>
+
+
+<!-- =====================================================
+     LOGIN PAGE
+====================================================== -->
+
+<main class="login-page">
+
+
+    <div class="login-container">
+
+
+        <!-- =================================================
+             LEFT CONTENT
+        ================================================== -->
+
+        <section class="login-left">
+
+            <div class="left-content">
+
+
+                <span class="small-label">
+                    Business Portal
+                </span>
+
+
+                <h1>
+
+                    Welcome to
+
+                    <span>
+                        StyleMyCatalog
+                    </span>
+
+                </h1>
+
+
+                <p>
+
+                    Access your account through our secure
+                    business portal. Select your account type
+                    and continue to manage your services.
+
+                </p>
+
+
+                <div class="features">
+
+                    <div class="feature">
+
+                        <span class="feature-icon">
+                            ✓
+                        </span>
+
+                        Secure Account Access
+
+                    </div>
+
+
+                    <div class="feature">
+
+                        <span class="feature-icon">
+                            ✓
+                        </span>
+
+                        Business Management
+
+                    </div>
+
+
+                    <div class="feature">
+
+                        <span class="feature-icon">
+                            ✓
+                        </span>
+
+                        Dedicated Account Support
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             RIGHT LOGIN
+        ================================================== -->
+
+        <section class="login-right">
+
+            <div class="login-form-area">
+
+
+                <div class="form-heading">
+
+                    <h2>
+                        Login
+                    </h2>
+
+                    <p>
+                        Choose your account type to continue
+                    </p>
+
+                </div>
+
+
+                <!-- ACCOUNT TYPE -->
+
+                <div class="account-types">
+
+
+                    <button
+                        type="button"
+                        class="account-type active"
+                        data-type="Customer"
+                    >
+
+                        <span class="account-icon">
+                            👤
+                        </span>
+
+                        Customer
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="account-type"
+                        data-type="Admin"
+                    >
+
+                        <span class="account-icon">
+                            🛡
+                        </span>
+
+                        Admin
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="account-type"
+                        data-type="Affiliate"
+                    >
+
+                        <span class="account-icon">
+                            🤝
+                        </span>
+
+                        Affiliate
+
+                    </button>
+
+
+                </div>
+
+
+                <!-- SELECTED TYPE -->
+
+                <div
+                    class="selected-account"
+                    id="selectedAccount"
+                >
+
+                    Login as Customer
+
+                </div>
+
+
+                <!-- LOGIN FORM -->
+
+                <form
+                    action="https://stylemycatalog.in/login-process.php"
+                    method="POST"
+                >
+
+                    <!-- ACCOUNT TYPE -->
+
+                    <input
+                        type="hidden"
+                        name="account_type"
+                        id="accountType"
+                        value="customer"
+                    >
+
+
+                    <!-- EMAIL -->
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <div class="input-box">
+
+                            <span>
+                                ✉
+                            </span>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                class="form-control"
+                                placeholder="Enter your email address"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PASSWORD -->
+
+                    <div class="form-group">
+
+                        <label for="password">
+                            Password
+                        </label>
+
+                        <div class="input-box">
+
+                            <span>
+                                🔒
+                            </span>
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                class="form-control"
+                                placeholder="Enter your password"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- OPTIONS -->
+
+                    <div class="form-options">
+
+                        <label class="remember">
+
+                            <input
+                                type="checkbox"
+                                name="remember"
+                            >
+
+                            Remember me
+
+                        </label>
+
+
+                        <a
+                            href="forgot-password.php.html"
+                            class="forgot"
+                        >
+                            Forgot Password?
+                        </a>
+
+                    </div>
+
+
+                    <!-- LOGIN -->
+
+                    <button
+                        type="submit"
+                        class="login-button"
+                    >
+
+                        Login as Customer
+
+                    </button>
+
+                </form>
+
+
+                <!-- REGISTER -->
+
+                <div class="register-text">
+
+                    Don't have an account?
+
+                    <a href="register.php.html">
+                        Create Account
+                    </a>
+
+                </div>
+
+
+                <!-- SECURITY -->
+
+                <div class="security-note">
+
+                    🔒
+
+                    Secure & Confidential Login
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</main>
+
+
+<!-- =====================================================
+     FOOTER
+====================================================== -->
+
+<footer class="footer">
+
+    © 2026    StyleMyCatalog.
+    All Rights Reserved.
+
+</footer>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+====================================================== -->
+
+<script>
+
+    const accountButtons =
+        document.querySelectorAll(".account-type");
+
+    const selectedAccount =
+        document.getElementById("selectedAccount");
+
+    const accountType =
+        document.getElementById("accountType");
+
+    const loginButton =
+        document.querySelector(".login-button");
+
+
+    accountButtons.forEach(
+        function(button) {
+
+            button.addEventListener(
+                "click",
+                function() {
+
+
+                    /* Remove active */
+
+                    accountButtons.forEach(
+                        function(item) {
+
+                            item.classList.remove(
+                                "active"
+                            );
+
+                        }
+                    );
+
+
+                    /* Activate selected */
+
+                    button.classList.add("active");
+
+
+                    /* Get type */
+
+                    const type =
+                        button.getAttribute(
+                            "data-type"
+                        );
+
+
+                    /* Lowercase value */
+
+                    const typeValue =
+                        type.toLowerCase();
+
+
+                    /* Update hidden field */
+
+                    accountType.value =
+                        typeValue;
+
+
+                    /* Update message */
+
+                    selectedAccount.textContent =
+                        "Login as " + type;
+
+
+                    /* Update button */
+
+                    loginButton.textContent =
+                        "Login as " + type;
+
+                }
+            );
+
+        }
+    );
+
+</script>
+
+
+</body>
+
+</html>

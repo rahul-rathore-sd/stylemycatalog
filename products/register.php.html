@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Register — Catalog & Listing Service</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --accent: #2b6cff;
+      --muted: #6c757d;
+    }
+
+    html,body{
+      height:100%;
+      margin:0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:#f5f7fb;
+    }
+
+    .split {
+      display:flex;
+      min-height:100vh;
+      width:100%;
+    }
+
+    /* left image */
+    .left {
+      flex:1;
+      min-width:40%;
+      background-image: url('images/new-register-banner.jpg');
+      background-position:center;
+      background-size:cover;
+      background-repeat:no-repeat;
+    }
+
+    /* right form area */
+    .right {
+      flex:1;
+      min-width:300px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:48px;
+      background:#ffffff;
+    }
+
+    /* form card */
+    .card-reg {
+      width:100%;
+      max-width:500px;
+      border:0;
+      border-radius:12px;
+      box-shadow: 0 10px 30px rgba(20,30,60,0.08);
+      padding:28px;
+    }
+
+    .brand {
+      font-weight:700;
+      color:var(--accent);
+      letter-spacing:0.2px;
+    }
+
+    .lead-muted { color:var(--muted); margin-bottom:18px; }
+
+    .form-control, .form-select {
+      border-radius:10px;
+      height:46px;
+      box-shadow:none;
+    }
+
+    .btn-primary {
+      border-radius:10px;
+      height:48px;
+      font-weight:600;
+      background:var(--accent);
+      border:0;
+    }
+
+    .small-note { font-size:13px; color:var(--muted); }
+
+    /* Responsive: stack on small screens */
+    @media (max-width: 900px){
+      .split { flex-direction:column; }
+      .left { height:240px; width:100%; min-width:unset; }
+      .right { padding:28px 18px; align-items:flex-start; justify-content:flex-start; }
+      body{ background:#fff; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="split">
+
+  <!-- LEFT IMAGE -->
+  <div class="left" role="img" aria-label="Catalog banner image"></div>
+
+  <!-- RIGHT FORM -->
+  <div class="right">
+    <div class="card-reg">
+<div class="text-center mb-3">
+    <a href="index.php.html">
+        <img src="logo.webp" alt="Logo" style="height: 65px;">
+    </a>
+</div>
+
+      <div class="mb-3 text-center">
+          
+        <div class="brand fs-4">Catalog & Listing Service</div>
+        <div class="lead-muted">Delhi — Flipkart · Amazon · Myntra · Meesho · Ajio · TataCliQ</div>
+      </div>
+
+      <!-- success modal trigger (server should redirect to ?success=1 after registration) -->
+      
+      <form action="https://stylemycatalog.in/products/submit-register.php" method="POST" novalidate>
+
+        <div class="row g-3">
+          <div class="col-12">
+            <label class="form-label">Full Name</label>
+            <input name="fullname" class="form-control" placeholder="Rahul Sharma" required>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Email address</label>
+            <input name="email" type="email" class="form-control" placeholder="name@company.com" required>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Mobile number</label>
+            <input name="mobile" type="tel" pattern="[0-9]{10}" class="form-control" placeholder="9876543210" maxlength="10" required>
+          </div>
+
+          <div class="col-md-8">
+            <label class="form-label">Location</label>
+            <input name="location" class="form-control" placeholder="New Delhi" required>
+          </div>
+
+          <div class="col-md-4">
+            <label class="form-label">Pin Code</label>
+            <input name="pincode" type="text" pattern="[0-9]{6}" maxlength="6" class="form-control" placeholder="110001" required>
+          </div>
+
+          <div class="col-12">
+            <label class="form-label">GST Number</label>
+            <input name="gst" id="gst" class="form-control" placeholder="07ABCDE1234F1Z5" maxlength="15" required>
+          </div>
+
+          <div class="col-12">
+            <label class="form-label">Service looking for</label>
+            <select name="service" class="form-select" required>
+              <option value="">Select service</option>
+              <option value="Catalog Management">Catalog Management</option>
+              <option value="Registration Service">Registration Service</option>
+              <option value="Digital Service">Digital Service</option>
+              <option value="Web Designing">Web Designing</option>
+              <option value="Others">Others</option>
+            </select>
+          </div>
+
+          <div class="col-12 mt-2">
+            <button type="submit" class="btn btn-primary w-100">Register</button>
+          </div>
+
+          <div class="col-12 text-center mt-3">
+            <div class="small-note">Already registered? <a href="login.php.html">Login here</a></div>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+</div>
+
+<!-- SUCCESS MODAL -->
+<div class="modal fade" id="successModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-success text-white">
+        <h5 class="modal-title">Registration Successful</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body text-center">
+        <p class="mb-1">Your account has been created successfully.</p>
+        <p class="small-note">You can now login using your GST number and the OTP sent to your registered email.</p>
+      </div>
+      <div class="modal-footer">
+        <a href="login.php.html" class="btn btn-success w-100">Go to Login</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Small client-side helpers -->
+<script>
+  // Auto uppercase GST
+  document.addEventListener('input', function(e){
+    if(e.target && e.target.id === 'gst'){
+      e.target.value = e.target.value.toUpperCase();
+    }
+  });
+
+  // Basic HTML5 validation UX improvement
+  (function(){
+    var form = document.querySelector('form');
+    form.addEventListener('submit', function(evt){
+      if(!form.checkValidity()){
+        evt.preventDefault();
+        evt.stopPropagation();
+        form.classList.add('was-validated');
+        // scroll to first invalid element on small devices
+        var inv = form.querySelector(':invalid');
+        if(inv){
+          inv.scrollIntoView({behavior:'smooth', block:'center'});
+          inv.focus();
+        }
+      }
+    }, false);
+  })();
+</script>
+
+</body>
+</html>
